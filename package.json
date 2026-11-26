@@ -4,6 +4,10 @@
   "private": true,
   "type": "module",
   "description": "Agent 高频面试题指南：题单与 28 篇逐题详解（基于 332 场一手面经统计与复核）",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/smartcai87/agent-interview-guide.git"
+  },
   "scripts": {
     "docs:dev": "vitepress dev .",
     "docs:build": "vitepress build . && mkdir -p .vitepress/dist/data && cp -r data/hits .vitepress/dist/data/hits && cp LICENSE .vitepress/dist/LICENSE",

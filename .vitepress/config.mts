@@ -150,6 +150,7 @@ export default defineConfig({
     ],
 
     socialLinks: [
+      { icon: 'github', link: 'https://github.com/smartcai87/agent-interview-guide' },
       { icon: 'x', link: 'https://x.com/cxjwin' }
     ],
 

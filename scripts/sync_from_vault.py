@@ -221,7 +221,7 @@ def build_question_25_page() -> str:
 
 def main() -> None:
     parser = argparse.ArgumentParser(description="Export Agent Interview Series from Obsidian Vault to GitHub Repo.")
-    parser.add_argument("--vault", type=Path, default=Path(__file__).resolve().parents[3], help="Path to x-articles Vault")
+    parser.add_argument("--vault", type=Path, default=Path(__file__).resolve().parents[2] / "x-articles", help="Path to x-articles Vault")
     parser.add_argument("--out", type=Path, default=Path(__file__).resolve().parents[1], help="Path to output GitHub repo")
     args = parser.parse_args()
 
