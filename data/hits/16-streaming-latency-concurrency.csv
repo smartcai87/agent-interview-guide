@@ -1,0 +1,73 @@
+发帖日期,标题,链接,作者（哈希）,问法分类
+2026-08-18,途游Agent二面凉经，难哭了😭,https://www.nowcoder.com/feed/main/detail/eccda50b085b44b0852c580c68a871b9,e44cf9a0,长耗时步骤：异步、进度、取消；延迟：慢在哪、怎么降
+2026-08-24,字节agent开发一面面经,https://www.nowcoder.com/discuss/921444774287003648,0486a842,SSE 是什么、和 HTTP、WebSocket 怎么选
+2026-08-24,欢乐互娱前端开发实习生一面,https://www.nowcoder.com/feed/main/detail/359a1961cc6c4510864a727cb0754825,0f1d44b0,SSE 是什么、和 HTTP、WebSocket 怎么选
+2026-08-26,小厂全栈面经（偏向前端）,https://www.nowcoder.com/feed/main/detail/b7a11a657f574ee6867f8752de0d52c7,46c48464,前端怎么渲染；断线、中断、续传、有序、心跳
+2026-08-28,小鹏Agent开发实习一面面经,https://www.nowcoder.com/feed/main/detail/3832f2e0ba074b4782daa6ff7a65a1f9,7070a2b7,长耗时步骤：异步、进度、取消
+2026-08-28,百度秋招Agent一面二面三面面经(三面挂),https://www.nowcoder.com/feed/main/detail/b9521e2b51e04afeac0a3a32e13f4da9,1bcb1197,模型调用的并发、限流和高并发
+2026-08-29,百度agent一面,https://www.nowcoder.com/feed/main/detail/53542e2dcfd44b1d84b0ae55b4fc1b35,ab122843,模型调用的并发、限流和高并发
+2026-08-30,同花顺 agent开发 三面,https://www.nowcoder.com/feed/main/detail/88c55ee65af04ac98c218b9d17c47a71,46718674,延迟：慢在哪、怎么降；模型调用的并发、限流和高并发
+2026-08-30,百度Agent二面,https://www.nowcoder.com/feed/main/detail/bca7dc14bd654e91b89792608111b211,ab122843,模型调用的并发、限流和高并发
+2026-08-31,阿里国际 agent开发 三面,https://www.nowcoder.com/feed/main/detail/747f07e71f4448bebdce6ada5de800cd,46718674,长耗时步骤：异步、进度、取消；延迟：慢在哪、怎么降
+2026-08-31,字节AI应用开发一面面经(中国交易与广告),https://www.nowcoder.com/feed/main/detail/b34f6902e8544fe2953696ed52e49dba,1bcb1197,长耗时步骤：异步、进度、取消
+2026-09-01,9.2 亚信安全 Agent 开发岗一面面经,https://www.nowcoder.com/feed/main/detail/00254f151d484eb89f8ab6781125d05a,10a8b96d,模型调用的并发、限流和高并发
+2026-09-03,抖音电商后端开发一面凉经,https://www.nowcoder.com/discuss/925065999378829312,9efe658a,长耗时步骤：异步、进度、取消
+2026-09-03,拼多多 agent 复活赛 一面,https://www.nowcoder.com/feed/main/detail/2109cf8eb0254507911fbf86bcbf51e4,46718674,流式返回怎么实现、推什么；流式里的 JSON 和工具调用
+2026-09-03,百度前端一面&二面,https://www.nowcoder.com/feed/main/detail/6211d5f22c8d4904ae220fb82aa29b76,9e5ed777,SSE 是什么、和 HTTP、WebSocket 怎么选；前端怎么渲染；模型调用的并发、限流和高并发
+2026-09-03,阿里边缘bu 秋招一面 （已过）,https://www.nowcoder.com/feed/main/detail/bdebbb6088b6405e9eb2bd2c345acb6e,e953ad3e,延迟：慢在哪、怎么降
+2026-09-04,字节跳动9.3 Agent开发一面面经,https://www.nowcoder.com/discuss/925342611194286080,6d9edc25,延迟：慢在哪、怎么降
+2026-09-06,百度Agent一面,https://www.nowcoder.com/feed/main/detail/72858aade19d443facc870fea8bb134f,4a1a8e81,流式返回怎么实现、推什么；SSE 是什么、和 HTTP、WebSocket 怎么选；工具和子 Agent 能不能并行
+2026-09-07,要务科技-面筋,https://www.nowcoder.com/discuss/926539013991796736,d17c9458,SSE 是什么、和 HTTP、WebSocket 怎么选
+2026-09-08,商汤 全栈开发 一面,https://www.nowcoder.com/feed/main/detail/4dab7dac5d114250a5b8025bb05cf17f,46718674,延迟：慢在哪、怎么降
+2026-09-08,pdd ai平台工程一面,https://www.nowcoder.com/feed/main/detail/945e5869249d4f4b86d4b6460f4486dd,ac432fd8,推理侧：批处理和加速
+2026-09-11,三七互娱线下面面经,https://www.nowcoder.com/feed/main/detail/cd9443129c2a4b05ad4e6b630bf46ad6,1651a906,延迟：慢在哪、怎么降；推理侧：批处理和加速
+2026-09-13,北京金山数娱 AI应用开发 一面,https://www.nowcoder.com/feed/main/detail/8f0f005a1f7a48958ac5f07bea3c5d88,ffb99768,模型调用的并发、限流和高并发
+2026-09-14,趣链科技Java开发面经,https://www.nowcoder.com/discuss/929042072709918720,dc1eb86d,长耗时步骤：异步、进度、取消
+2026-09-15,字节前端-泛抖音一面面经,https://www.nowcoder.com/feed/main/detail/27ecaad483364bdaa0c64bc88c4248ca,af33e84c,SSE 是什么、和 HTTP、WebSocket 怎么选；断线、中断、续传、有序、心跳
+2026-09-15,9.14字节抖音电商客户端一面,https://www.nowcoder.com/feed/main/detail/9d9259986b304b749bc8ab07c20365c9,f1f42af1,流式返回怎么实现、推什么
+2026-09-16,快手日常实习 一面,https://www.nowcoder.com/feed/main/detail/5089cbce54834a7bb57ae2c69b7b9a89,e953ad3e,延迟：慢在哪、怎么降
+2026-09-17,快手前端一面：已挂,https://www.nowcoder.com/feed/main/detail/47064360c8c24c5bb7a1ea2813bd36c3,aaa6aabb,SSE 是什么、和 HTTP、WebSocket 怎么选；断线、中断、续传、有序、心跳
+2026-09-18,Agent 开发面经,https://www.nowcoder.com/discuss/930572525178748928,14a52053,模型调用的并发、限流和高并发
+2026-09-18,东方财富一面 挂,https://www.nowcoder.com/feed/main/detail/1de289019a1542659820e66c330795d1,5d066655,前端怎么渲染
+2026-09-19,虚拟盒子 前端实习 · 面经（2026.09.17）,https://www.nowcoder.com/discuss/930884171591876608,145bf0ee,流式返回怎么实现、推什么；断线、中断、续传、有序、心跳
+2026-09-19,度小满一面,https://www.nowcoder.com/feed/main/detail/41baab8c631647568203ebfaf3898574,da7b3ace,SSE 是什么、和 HTTP、WebSocket 怎么选；断线、中断、续传、有序、心跳
+2026-09-21,百度 Agent 后端三面,https://www.nowcoder.com/discuss/931476137576845312,9d1cdc93,延迟：慢在哪、怎么降；速度、准确、成本怎么取舍
+2026-09-22,拼多多 agent 一面凉经,https://www.nowcoder.com/feed/main/detail/4dd4b979b1f74625aaef3e7b975142ba,62ec7dd3,工具和子 Agent 能不能并行
+2026-09-22,9.22 阿里千问二面,https://www.nowcoder.com/feed/main/detail/5ff7b7fde8bc49eb960d5badde3ac623,1e372fd0,模型调用的并发、限流和高并发
+2026-09-22,字节前端一面面经,https://www.nowcoder.com/feed/main/detail/a6677021bb844def8fe5d71fbc3ce434,327ea127,前端怎么渲染
+2026-09-22,字节前端一面面经（剪映）,https://www.nowcoder.com/feed/main/detail/ffe074f01683402fb85c324430f2877d,4b446a86,断线、中断、续传、有序、心跳
+2026-09-23,百度后端开发一面凉经,https://www.nowcoder.com/discuss/932313667943616512,e6049ae2,流式里的 JSON 和工具调用
+2026-09-23,携程agent开发一面（凉经）,https://www.nowcoder.com/feed/main/detail/0d590f82f4f243b180ee923860010b94,508652c9,延迟：慢在哪、怎么降
+2026-09-23,【社招】腾讯二面面经,https://www.nowcoder.com/feed/main/detail/12b18eae310d4b7eadd896aef7f4a712,781d4ba1,长耗时步骤：异步、进度、取消
+2026-09-23,淘天供应链ai应用研发一面,https://www.nowcoder.com/feed/main/detail/8656f1483ebd441bac7c17c313e5394a,7b3882a1,工具和子 Agent 能不能并行
+2026-09-24,字节 Agent 秋招二面,https://www.nowcoder.com/discuss/932657562825027584,1b2b9a72,延迟：慢在哪、怎么降
+2026-09-24,小红书 Product Engineer（AI与全栈方向）-社区工程 一面面经,https://www.nowcoder.com/feed/main/detail/70ad5ead2f784676b0b399eab877d3d4,15ec98ec,模型调用的并发、限流和高并发
+2026-09-24,27秋招-恒生电子AI面试-AI应用开发岗-26.9.23,https://www.nowcoder.com/feed/main/detail/724b6bc0f02b42e58ff7397be51df3b5,d497c36b,速度、准确、成本怎么取舍
+2026-09-24,字节全栈二面-中国交易与广告：在空调房给我面出汗了😓,https://www.nowcoder.com/feed/main/detail/c3d462fb98c246e08510a2555ce5ba90,aaa6aabb,断线、中断、续传、有序、心跳
+2026-09-24,9.15秋招东方财富AI应用一面,https://www.nowcoder.com/feed/main/detail/d406314e733c4fc8945637ce5d06cdcf,6c86aeea,工具和子 Agent 能不能并行
+2026-09-25,【面经】字节/AI 应用工程师 一面挂经……,https://www.nowcoder.com/discuss/933023499399024640,e62f07d0,长耗时步骤：异步、进度、取消
+2026-09-25,字节跳动 - 中国交易与广告 - 后端 - 一面,https://www.nowcoder.com/feed/main/detail/4bb4236a63fc42f6823dd108bb003d8d,47ff3afb,流式返回怎么实现、推什么；长耗时步骤：异步、进度、取消
+2026-09-28,阿里云一面,https://www.nowcoder.com/feed/main/detail/ceade00d742046d0bef6bee7fe7a7aad,ab122843,工具和子 Agent 能不能并行；模型调用的并发、限流和高并发
+2026-09-29,阿里云二面,https://www.nowcoder.com/feed/main/detail/640ec3ff1d7d4e9c8e42f5ededb1e4a6,ab122843,模型调用的并发、限流和高并发
+2026-09-30,度小满 - AI 全栈研发 - 一面,https://www.nowcoder.com/feed/main/detail/f9c29fa841664294b8ab7e9921072afd,47ff3afb,断线、中断、续传、有序、心跳
+2026-10-01,美团秋招AI后端一面二面面经（食杂零售）,https://www.nowcoder.com/feed/main/detail/0fade3c42efb40e5ae3ca0dcfd3d4dfa,1bcb1197,流式返回怎么实现、推什么；SSE 是什么、和 HTTP、WebSocket 怎么选
+2026-10-02,腾讯大模型算法岗一二面面经,https://www.nowcoder.com/feed/main/detail/744b588e62b444a19732eed3fa9aad1c,b0cad122,延迟：慢在哪、怎么降
+2026-10-07,秋招-字节跳动-抖音电商-Agent开发一/二/三面,https://www.nowcoder.com/discuss/937314680270311424,2b84dafa,速度、准确、成本怎么取舍
+2026-10-07,9.30 binance AI全栈开发实习一面,https://www.nowcoder.com/feed/main/detail/e2194645f6a44f68ab131372025297c1,41621aec,长耗时步骤：异步、进度、取消
+2026-10-08,满帮ai全栈 一面,https://www.nowcoder.com/feed/main/detail/0dfa45a987bb4c19b6963af6bbeb5815,4cf6efa7,流式返回怎么实现、推什么；断线、中断、续传、有序、心跳
+2026-10-09,高斯信息技术，ai开发工程师，一面,https://www.nowcoder.com/feed/main/detail/80a2ffb74adf42d9adec69ee3b7c73eb,98eae2a4,延迟：慢在哪、怎么降
+2026-10-09,10.8 pdd秋招 agent 一面,https://www.nowcoder.com/feed/main/detail/b7c5a262265f41e6ab95c008f7dd31de,62ec7dd3,延迟：慢在哪、怎么降
+2026-10-12,炎魂网络 前端秋招一二面面经,https://www.nowcoder.com/discuss/939205928174342144,b712076f,断线、中断、续传、有序、心跳
+2026-10-12,南方基金 AI应用大模型方向 笔面试梳理,https://www.nowcoder.com/feed/main/detail/0d707380326e4d8cbd3fa310c3f6f441,b0c6af91,推理侧：批处理和加速
+2026-10-12,美团Agent一面,https://www.nowcoder.com/feed/main/detail/18fa4134edb14e8c901787ee5cd33ace,ab122843,延迟：慢在哪、怎么降
+2026-10-12,某某大厂 一二三面 测试开发岗,https://www.nowcoder.com/feed/main/detail/7e8a226e2ecb42dc8a5fcd4c7659acbe,d4bf6ce7,SSE 是什么、和 HTTP、WebSocket 怎么选；断线、中断、续传、有序、心跳；延迟：慢在哪、怎么降；模型调用的并发、限流和高并发
+2026-10-13,字节Agent全栈一面-Date泛抖音,https://www.nowcoder.com/feed/main/detail/3d554c6d99e74b93a673fa9c39e9d113,aaa6aabb,前端怎么渲染；流式里的 JSON 和工具调用
+2026-10-14,字节跳动 - Agent 研发 - 一面,https://www.nowcoder.com/feed/main/detail/0b91e9f5fbba4af4865c6fadc9a790e8,47ff3afb,SSE 是什么、和 HTTP、WebSocket 怎么选
+2026-10-14,美团和阿里二面问题（主要都是在问nexus-agent-pro）,https://www.nowcoder.com/feed/main/detail/a9e773c96cae4a8ebbca23d84f59cb8c,c0cd28d8,速度、准确、成本怎么取舍
+2026-10-14,放生面经-百度,https://www.nowcoder.com/feed/main/detail/fc061fe55af84effb8014ed6c60db92d,51a033e9,SSE 是什么、和 HTTP、WebSocket 怎么选；流式返回怎么实现、推什么；断线、中断、续传、有序、心跳
+2026-10-16,网易互娱 AI应用开发 日常实习,https://www.nowcoder.com/feed/main/detail/683ffea1ead24f8d8539f6bab3b7b361,0fd6da60,模型调用的并发、限流和高并发
+2026-10-17,字节全栈二面面经,https://www.nowcoder.com/feed/main/detail/3cac2a5686f5478f849d7e64a5a2e124,da31a876,SSE 是什么、和 HTTP、WebSocket 怎么选；流式返回怎么实现、推什么
+2026-10-17,携程agent一面,https://www.nowcoder.com/feed/main/detail/9f492f65706f42ed85ecc2d294690638,ab122843,延迟：慢在哪、怎么降
+2026-10-17,网易agent开发岗一面,https://www.nowcoder.com/feed/main/detail/bad72b1323274ad5b172039f48bfa4b1,850b1a68,模型调用的并发、限流和高并发；延迟：慢在哪、怎么降
+2026-10-18,九方智投一面凉经,https://www.nowcoder.com/discuss/941422536590434304,f8140ee2,速度、准确、成本怎么取舍
+2026-10-18,小厂Agent开发一面,https://www.nowcoder.com/feed/main/detail/51a65e9e02e949dbb52e90b5691a20f4,2f300d45,延迟：慢在哪、怎么降

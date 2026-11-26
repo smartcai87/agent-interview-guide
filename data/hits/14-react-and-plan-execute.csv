@@ -1,0 +1,63 @@
+发帖日期,标题,链接,作者（哈希）,问法分类
+2026-08-18,哔哩哔哩AI应用岗agent开发一面,https://www.nowcoder.com/feed/main/detail/0df78025653d492d86cc7b7273c2a0c2,50e2a1be,Planner、Executor、Critic 各管什么
+2026-08-18,淘天日常实习生-用户运营技术-AI应用开发工程师一面凉经,https://www.nowcoder.com/feed/main/detail/5dca9d9dd8284cc4aada23b9f0c20f15,296ca60c,Plan 模式怎么设计（多在 AI Coding）
+2026-08-19,快手大模型应用Java实习一面面经，8.17日面,https://www.nowcoder.com/feed/main/detail/756a5f6d2c914bf0a9edca5787bf6266,6cea7727,还有哪些范式
+2026-08-20,面经-8,https://www.nowcoder.com/feed/main/detail/36065a6f101b4e4bb4d0b9a095579303,a9ea3208,还有哪些范式
+2026-08-24,27届秋招-腾讯WXG-微信读书-一面（已挂）,https://www.nowcoder.com/feed/main/detail/3ffc762437274543b6a8f5e2ea6fb535,23d6a15d,长任务：计划放哪、怎么不跑偏
+2026-08-24,欢乐互娱前端开发实习生一面,https://www.nowcoder.com/feed/main/detail/359a1961cc6c4510864a727cb0754825,0f1d44b0,Plan 模式怎么设计（多在 AI Coding）
+2026-08-24,虾皮Agent开发一面面经,https://www.nowcoder.com/feed/main/detail/79fe3fc8f8cb4c4d9beca478f4279e3a,cc91423f,ReAct 是什么、一轮怎么走、怎么实现
+2026-08-25,快手 效果营销 日常 二面 （已挂）,https://www.nowcoder.com/discuss/921722245028794368,89db9098,ReAct 和 Plan-and-Execute 的区别、怎么选；还有哪些范式；长任务：计划放哪、怎么不跑偏
+2026-08-25,美团Agent开发一面 日常,https://www.nowcoder.com/feed/main/detail/58159306df52463ab75d72daa80d66df,842c127f,ReAct 和 Plan-and-Execute 的区别、怎么选
+2026-08-26,MINISO名创优品Agent开发实习一面,https://www.nowcoder.com/feed/main/detail/f844a4ac20be44bc9b3f756bd0ebb84c,55f03cf7,ReAct 的缺点、什么时候不够用；ReAct 和 Plan-and-Execute 的区别、怎么选；和 Workflow、状态机的关系
+2026-08-28,小鹏Agent开发实习一面面经,https://www.nowcoder.com/feed/main/detail/3832f2e0ba074b4782daa6ff7a65a1f9,7070a2b7,ReAct 是什么、一轮怎么走、怎么实现；Plan 模式怎么设计（多在 AI Coding）
+2026-08-28,百度-一面 后端 Go/Agent,https://www.nowcoder.com/discuss/922907945363349504,71f817fd,长任务：计划放哪、怎么不跑偏
+2026-08-28,百度秋招Agent一面二面三面面经(三面挂),https://www.nowcoder.com/feed/main/detail/b9521e2b51e04afeac0a3a32e13f4da9,1bcb1197,ReAct 是什么、一轮怎么走、怎么实现
+2026-08-30,0721百度后端开发一面（海外AI产品）,https://www.nowcoder.com/feed/main/detail/e85010df058348e7bf91fcc2172e0cd8,11da26bc,ReAct 是什么、一轮怎么走、怎么实现；ReAct 的缺点、什么时候不够用；和 Workflow、状态机的关系
+2026-08-30,OPPO 27届 IT开发一面凉经｜纯Agent拷打：ReAct、MCP、Skill,https://www.nowcoder.com/discuss/923561467092160512,7c2cc738,ReAct 是什么、一轮怎么走、怎么实现
+2026-08-31,27届秋招-虾皮-一面,https://www.nowcoder.com/feed/main/detail/e133c2610bde4adc812bba66c62e1641,23d6a15d,长任务：计划放哪、怎么不跑偏
+2026-08-31,阿里国际 agent开发 三面,https://www.nowcoder.com/feed/main/detail/747f07e71f4448bebdce6ada5de800cd,46718674,长任务：计划放哪、怎么不跑偏
+2026-09-01,9.1北京小厂日常实习ai面经,https://www.nowcoder.com/feed/main/detail/acd9a6c18142403b89398366cd4bbadd,4dcdf9d3,ReAct 和 Plan-and-Execute 的区别、怎么选
+2026-09-03,字节二面（Trae）,https://www.nowcoder.com/discuss/924821959647440896,c98bb492,Plan 模式怎么设计（多在 AI Coding）
+2026-09-03,阿里边缘bu 秋招一面 （已过）,https://www.nowcoder.com/feed/main/detail/bdebbb6088b6405e9eb2bd2c345acb6e,e953ad3e,ReAct 的缺点、什么时候不够用
+2026-09-04,字节秋招二面,https://www.nowcoder.com/feed/main/detail/11b0ef73177f4e84ae2a9f0db7d5ca9a,0f766e71,Plan 模式怎么设计（多在 AI Coding）
+2026-09-07,快手 AI 全栈二面,https://www.nowcoder.com/discuss/926528416512315392,9d1cdc93,还有哪些范式
+2026-09-07,淘天一面,https://www.nowcoder.com/discuss/926606679108521984,c98bb492,ReAct 是什么、一轮怎么走、怎么实现
+2026-09-08,阿里 Token Foundry AI应用研发二面面经,https://www.nowcoder.com/feed/main/detail/ed25d2f60ddc4436b0139a7c52e62a61,98eae2a4,Planner、Executor、Critic 各管什么
+2026-09-09,阿里优酷二面（已过）,https://www.nowcoder.com/feed/main/detail/13bdf306b95f4cc9b6fafeec2e74ad70,e953ad3e,和 Workflow、状态机的关系
+2026-09-10,"9.9快手电商后端实习 一面凉面(项目拷打,秒挂)",https://www.nowcoder.com/feed/main/detail/78fc3b815b4a4b3bb27d642fb53da16b,f1bb17d5,ReAct 是什么、一轮怎么走、怎么实现
+2026-09-11,百度搜索后端二面 9.2,https://www.nowcoder.com/feed/main/detail/827bbf23fcac4e8c9efc5dabc129cb68,41f1b7c2,ReAct 是什么、一轮怎么走、怎么实现
+2026-09-14,小红书 Agentic 端侧推理优化实习生一面,https://www.nowcoder.com/feed/main/detail/7d354aa6146d467a92bf1132dd33438f,4d319f7e,还有哪些范式；计划错了怎么办（Replan）
+2026-09-14,新旦智能 AI应用开发 一面,https://www.nowcoder.com/feed/main/detail/299d356b23044bf39fb29e7f8569761d,ffb99768,长任务：计划放哪、怎么不跑偏
+2026-09-15,9.15 蚂蚁一面,https://www.nowcoder.com/feed/main/detail/754ac010a05e4090a05d7ba4d06c757f,1e372fd0,长任务：计划放哪、怎么不跑偏
+2026-09-21,9.21 蚂蚁二面,https://www.nowcoder.com/feed/main/detail/52b419448b854e24bbdf41ca9e6ffe06,1e372fd0,长任务：计划放哪、怎么不跑偏
+2026-09-21,字节数据中台Agent全栈面经,https://www.nowcoder.com/feed/main/detail/fe77496948f74b4091ab4bb6e8156c8b,0fd6da60,还有哪些范式
+2026-09-21,百度 Agent 后端三面,https://www.nowcoder.com/discuss/931476137576845312,9d1cdc93,长任务：计划放哪、怎么不跑偏
+2026-09-21,百度大模型算法岗一二面面经,https://www.nowcoder.com/feed/main/detail/15b32d64325d4c968096eba29076d75d,b0cad122,ReAct 是什么、一轮怎么走、怎么实现
+2026-09-22,字节前端一面面经（剪映）,https://www.nowcoder.com/feed/main/detail/ffe074f01683402fb85c324430f2877d,4b446a86,ReAct 是什么、一轮怎么走、怎么实现
+2026-09-22,字节跳动 中国交易与广告 电商 日常 （oc）面经,https://www.nowcoder.com/feed/main/detail/45e715fbedcb4c1c93a968647823214c,89db9098,还有哪些范式
+2026-09-22,度小满 AI 全栈二面,https://www.nowcoder.com/discuss/931952631340077056,9d1cdc93,和 Workflow、状态机的关系
+2026-09-22,淘天集团 Agent算法 一面,https://www.nowcoder.com/discuss/931957859154132992,d3fa1da1,ReAct 是什么、一轮怎么走、怎么实现
+2026-09-22,美团后端开发一面,https://www.nowcoder.com/discuss/932016310274228224,4b7f262f,ReAct 的缺点、什么时候不够用；还有哪些范式；计划错了怎么办（Replan）
+2026-09-23,百度后端开发一面凉经,https://www.nowcoder.com/discuss/932313667943616512,e6049ae2,ReAct 是什么、一轮怎么走、怎么实现；ReAct 的缺点、什么时候不够用；ReAct 和 Plan-and-Execute 的区别、怎么选；计划错了怎么办（Replan）
+2026-09-24,27秋招-恒生电子AI面试-AI应用开发岗-26.9.23,https://www.nowcoder.com/feed/main/detail/724b6bc0f02b42e58ff7397be51df3b5,d497c36b,ReAct 和 Plan-and-Execute 的区别、怎么选；还有哪些范式；计划错了怎么办（Replan）
+2026-09-24,9.15快手二面AI应用,https://www.nowcoder.com/feed/main/detail/5356d768dc7a4c62a989ee425bef7b12,6c86aeea,ReAct 和 Plan-and-Execute 的区别、怎么选
+2026-09-24,小红书 Product Engineer（AI与全栈方向）-社区工程 一面面经,https://www.nowcoder.com/feed/main/detail/70ad5ead2f784676b0b399eab877d3d4,15ec98ec,ReAct 是什么、一轮怎么走、怎么实现
+2026-09-30,合肥某头部企业软件开发实习生面试问题汇总（时长1个小时）[道心破碎版],https://www.nowcoder.com/feed/main/detail/d2c3a96201704d98b060db827c0ca808,1def0551,ReAct 是什么、一轮怎么走、怎么实现
+2026-10-01,美团秋招AI后端一面二面面经（食杂零售）,https://www.nowcoder.com/feed/main/detail/0fade3c42efb40e5ae3ca0dcfd3d4dfa,1bcb1197,Planner、Executor、Critic 各管什么
+2026-10-03,经纬恒润ai应用开发一面面经,https://www.nowcoder.com/feed/main/detail/32d60ac358504e86aab2d634a15b996b,46e707c8,和 Workflow、状态机的关系
+2026-10-04,阿里千问Agent开发二面,https://www.nowcoder.com/feed/main/detail/456b3698145c431dacdbe5a1ff7d057c,b0cad122,还有哪些范式
+2026-10-10,10.10 无锡赫玛科技,https://www.nowcoder.com/feed/main/detail/24a0ee8b5d2c4d65aaf5fc1e18bfcc23,10a8b96d,ReAct 是什么、一轮怎么走、怎么实现
+2026-10-10,b站Java开发一面,https://www.nowcoder.com/discuss/938405156461215744,4b7f262f,ReAct 是什么、一轮怎么走、怎么实现
+2026-10-11,字节内部跨转 抖音开放平台一面,https://www.nowcoder.com/feed/main/detail/f73acafa8a1d4123a3ec0324a446691f,f9b769ce,Planner、Executor、Critic 各管什么
+2026-10-12,南方基金 AI应用大模型方向 笔面试梳理,https://www.nowcoder.com/feed/main/detail/0d707380326e4d8cbd3fa310c3f6f441,b0c6af91,ReAct 的缺点、什么时候不够用；还有哪些范式
+2026-10-12,字节 二面 10.12,https://www.nowcoder.com/feed/main/detail/63e2f08340594129b803aa6e6ea43a5f,3ff8a1ca,ReAct 是什么、一轮怎么走、怎么实现；ReAct 的缺点、什么时候不够用
+2026-10-12,字节业务中台AI全栈面经——日常实习,https://www.nowcoder.com/feed/main/detail/6ac5ba31705a4b64a407b087f39d5447,7353e461,ReAct 和 Plan-and-Execute 的区别、怎么选；计划错了怎么办（Replan）；和 Workflow、状态机的关系
+2026-10-12,美团一面全栈开发日常实习面经,https://www.nowcoder.com/feed/main/detail/95e9fc44397d4118ba3946ef0d33b6da,a1300121,ReAct 和 Plan-and-Execute 的区别、怎么选；还有哪些范式
+2026-10-13,记录小厂一面,https://www.nowcoder.com/discuss/939580601693229056,702b41bb,ReAct 是什么、一轮怎么走、怎么实现
+2026-10-14,字节跳动 - Agent 研发 - 一面,https://www.nowcoder.com/feed/main/detail/0b91e9f5fbba4af4865c6fadc9a790e8,47ff3afb,还有哪些范式
+2026-10-16,华顺信安golang开发实习 VibeCoding笔试+面试,https://www.nowcoder.com/discuss/940603493713207296,b29decfb,计划错了怎么办（Replan）；Plan 模式怎么设计（多在 AI Coding）
+2026-10-16,得物Java开发工程师二面凉经,https://www.nowcoder.com/discuss/940731081119092736,e6049ae2,ReAct 和 Plan-and-Execute 的区别、怎么选
+2026-10-16,腾讯WXG实习一面,https://www.nowcoder.com/feed/main/detail/c2914a90116a4d6692851fecb3c09c40,b0cad122,Plan 模式怎么设计（多在 AI Coding）
+2026-10-17,字节全栈二面面经,https://www.nowcoder.com/feed/main/detail/3cac2a5686f5478f849d7e64a5a2e124,da31a876,和 Workflow、状态机的关系
+2026-10-17,网易agent开发岗一面,https://www.nowcoder.com/feed/main/detail/bad72b1323274ad5b172039f48bfa4b1,850b1a68,ReAct 和 Plan-and-Execute 的区别、怎么选；还有哪些范式
+2026-10-18,小厂Agent开发一面,https://www.nowcoder.com/feed/main/detail/51a65e9e02e949dbb52e90b5691a20f4,2f300d45,还有哪些范式

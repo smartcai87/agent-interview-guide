@@ -1,0 +1,98 @@
+发帖日期,标题,链接,作者（哈希）,问法分类
+2026-08-18,momenta二面,https://www.nowcoder.com/feed/main/detail/337fa1100b3c4d4ca24d113b5ca26f85,045aa89f,了解哪些 Agent 框架、怎么选型
+2026-08-18,淘天Ai一面,https://www.nowcoder.com/feed/main/detail/8e5fb9efdc154b9e913a2c8bde2a2a0b,9e5e3710,LangChain 和 LangGraph 的区别、怎么选
+2026-08-18,哔哩哔哩AI应用岗agent开发一面,https://www.nowcoder.com/feed/main/detail/0df78025653d492d86cc7b7273c2a0c2,50e2a1be,LangChain 本身：组件、LCEL、版本、LangSmith
+2026-08-18,途游Agent二面凉经，难哭了😭,https://www.nowcoder.com/feed/main/detail/eccda50b085b44b0852c580c68a871b9,e44cf9a0,LangGraph 的原理和核心组件
+2026-08-20,面经-8,https://www.nowcoder.com/feed/main/detail/36065a6f101b4e4bb4d0b9a095579303,a9ea3208,LangChain 本身：组件、LCEL、版本、LangSmith
+2026-08-23,深信服 agent 三面,https://www.nowcoder.com/feed/main/detail/b64e8fddbfc642ec9aa33bcdb9aab9aa,46718674,了解哪些 Agent 框架、怎么选型
+2026-08-24,小红书Agent开发实习生一面凉经，附百度Agent凉经,https://www.nowcoder.com/feed/main/detail/e319aadc79a9479397a6661a7f5ca088,55f03cf7,LangGraph 的原理和核心组件、了解哪些 Agent 框架、怎么选型、项目里用了什么框架、怎么用
+2026-08-25,小红书Agent开发二面面经,https://www.nowcoder.com/feed/main/detail/9f7361c709f4413396988b4f334a0d6f,1bcb1197,为什么用框架、为什么不用、自研还是开源
+2026-08-25,字节跳动 后端开发 日常实习一面,https://www.nowcoder.com/feed/main/detail/3e522f6018904b85b0a5def4222e7740,7b4690eb,LangChain 和 LangGraph 的区别、怎么选
+2026-08-26,MINISO名创优品Agent开发实习一面,https://www.nowcoder.com/feed/main/detail/f844a4ac20be44bc9b3f756bd0ebb84c,55f03cf7,了解哪些 Agent 框架、怎么选型
+2026-08-27,货拉拉二面,https://www.nowcoder.com/discuss/922278490353717248,c98bb492,项目里用了什么框架、怎么用
+2026-08-27,百度后端一面,https://www.nowcoder.com/feed/main/detail/d3fdf94bbee24c1f842e9af2f4d3bafb,ab122843,为什么用框架、为什么不用、自研还是开源
+2026-08-27,某工业小厂-后端开发（ai应用方向）校招面经,https://www.nowcoder.com/feed/main/detail/8ed6f84c7d354d8c8955a854ae0a88be,eeefcc19,了解哪些 Agent 框架、怎么选型
+2026-08-27,九号公司Agent开发实习一面，1h30m,https://www.nowcoder.com/feed/main/detail/c0b53fdd38e041d2bc779753d04ee2ce,55f03cf7,LangGraph 的原理和核心组件
+2026-08-28,8.18 百度前端实习一面,https://www.nowcoder.com/feed/main/detail/4cb9fa9388f745f0857a4c0e8c7417b5,9e5ed777,LangChain 本身：组件、LCEL、版本、LangSmith
+2026-08-29,0811京东后端开发一面面经,https://www.nowcoder.com/feed/main/detail/f4a16776108045f59d808117db04dbfe,11da26bc,为什么用框架、为什么不用、自研还是开源
+2026-08-30,百度Agent二面,https://www.nowcoder.com/feed/main/detail/bca7dc14bd654e91b89792608111b211,ab122843,为什么用框架、为什么不用、自研还是开源、LangChain 本身：组件、LCEL、版本、LangSmith
+2026-08-30,0721百度后端开发一面（海外AI产品）,https://www.nowcoder.com/feed/main/detail/e85010df058348e7bf91fcc2172e0cd8,11da26bc,LangGraph 的原理和核心组件
+2026-08-30,泛微网络智能化开发工程师面经,https://www.nowcoder.com/discuss/923615478944104448,409b4c44,项目里用了什么框架、怎么用
+2026-08-30,同花顺 agent开发 三面,https://www.nowcoder.com/feed/main/detail/88c55ee65af04ac98c218b9d17c47a71,46718674,了解哪些 Agent 框架、怎么选型
+2026-08-31,中兴软开一面,https://www.nowcoder.com/feed/main/detail/0b39815babfb47108464ffabdf929eba,ab122843,项目里用了什么框架、怎么用
+2026-08-31,小鹏二面,https://www.nowcoder.com/discuss/924072511011102720,c98bb492,了解哪些 Agent 框架、怎么选型
+2026-09-01,8.27 虾皮agent开发一面,https://www.nowcoder.com/feed/main/detail/a4e300dd2c6c47ebb9804c024e8ce5ba,850b1a68,为什么用框架、为什么不用、自研还是开源、LangChain 本身：组件、LCEL、版本、LangSmith
+2026-09-01,9.1天津小厂agent日常实习面经,https://www.nowcoder.com/feed/main/detail/d408e299fa164a1190ec9b8eadbefb4d,4dcdf9d3,项目里用了什么框架、怎么用
+2026-09-02,小鹏汽车AI全栈产品研发培训生一面面经,https://www.nowcoder.com/feed/main/detail/ff967cd4e7384b26b38823025297450b,dba8e39b,项目里用了什么框架、怎么用
+2026-09-02,深信服Agent开发实习生一面二面，长时间被吊着，最终被横向掉了,https://www.nowcoder.com/feed/main/detail/14b2c379ae434062a009aefea9fc5df9,55f03cf7,了解哪些 Agent 框架、怎么选型
+2026-09-02,百度后端一面,https://www.nowcoder.com/discuss/924730985210458112,9d1cdc93,了解哪些 Agent 框架、怎么选型
+2026-09-03,字节二面（Trae）,https://www.nowcoder.com/discuss/924821959647440896,c98bb492,了解哪些 Agent 框架、怎么选型
+2026-09-03,第三次去哪儿旅行一面，AI面试问的是前端吗？,https://www.nowcoder.com/feed/main/detail/2ed12b3fa1d4491f8bb029f99cf9de73,b6557e00,LangChain 和 LangGraph 的区别、怎么选
+2026-09-03,抖音电商后端开发一面凉经,https://www.nowcoder.com/discuss/925065999378829312,9efe658a,项目里用了什么框架、怎么用
+2026-09-04,pdd agent二面,https://www.nowcoder.com/feed/main/detail/f5e7351df8364147ac8da085b99d9d18,ab122843,LangChain 和 LangGraph 的区别、怎么选、为什么用框架、为什么不用、自研还是开源
+2026-09-06,0827-字节大模型应用开发(一面)-秋招,https://www.nowcoder.com/discuss/926086211272196096,e4547065,LangChain 和 LangGraph 的区别、怎么选
+2026-09-06,腾讯大模型算法岗一面面经,https://www.nowcoder.com/feed/main/detail/924b039b90864b1caaf11d8f2e0184cc,b0cad122,为什么用框架、为什么不用、自研还是开源
+2026-09-07,快手 AI 全栈二面,https://www.nowcoder.com/discuss/926528416512315392,9d1cdc93,为什么用框架、为什么不用、自研还是开源、了解哪些 Agent 框架、怎么选型
+2026-09-07,淘天一面,https://www.nowcoder.com/discuss/926606679108521984,c98bb492,了解哪些 Agent 框架、怎么选型、项目里用了什么框架、怎么用
+2026-09-08,9.8百度AI测开一面,https://www.nowcoder.com/feed/main/detail/1992e19e6a3c401e9d07349988f5dbfd,de0661ac,LangChain 和 LangGraph 的区别、怎么选、LangGraph 的持久化、中断和人工介入
+2026-09-09,27届广州某中小厂python后端实习面经，用的agent简历投的，已oc,https://www.nowcoder.com/feed/main/detail/fbd28b541e1b4f498a58e84efb7314cf,58ef4485,了解哪些 Agent 框架、怎么选型
+2026-09-10,联想【面试】9.10,https://www.nowcoder.com/feed/main/detail/022ab580ee68432daf536a939e86aefa,9646c7d6,LangChain 本身：组件、LCEL、版本、LangSmith
+2026-09-10,"9.9快手电商后端实习   一面凉面(项目拷打,秒挂)",https://www.nowcoder.com/feed/main/detail/78fc3b815b4a4b3bb27d642fb53da16b,f1bb17d5,项目里用了什么框架、怎么用
+2026-09-10,中科全安一面+二面,https://www.nowcoder.com/feed/main/detail/ed0901dd5eb54235a65f97a5ebe7239d,61dc3b4a,为什么用框架、为什么不用、自研还是开源
+2026-09-11,9.8 小厂 agent开发实习 面经,https://www.nowcoder.com/feed/main/detail/2f4e4cde4e524a16aae5f55a89c49273,10a8b96d,LangChain 和 LangGraph 的区别、怎么选、了解哪些 Agent 框架、怎么选型
+2026-09-11,百度搜索后端二面 9.2,https://www.nowcoder.com/feed/main/detail/827bbf23fcac4e8c9efc5dabc129cb68,41f1b7c2,LangChain 和 LangGraph 的区别、怎么选
+2026-09-11,三七互娱线下面面经,https://www.nowcoder.com/feed/main/detail/cd9443129c2a4b05ad4e6b630bf46ad6,1651a906,LangGraph 的原理和核心组件
+2026-09-12,千问事业部一面 9.7 已挂,https://www.nowcoder.com/feed/main/detail/415f38423022461f87767cca1a0d48f2,3ff8a1ca,LangChain 本身：组件、LCEL、版本、LangSmith
+2026-09-14,新旦智能 AI应用开发 一面,https://www.nowcoder.com/feed/main/detail/299d356b23044bf39fb29e7f8569761d,ffb99768,为什么用框架、为什么不用、自研还是开源、了解哪些 Agent 框架、怎么选型、LangChain 本身：组件、LCEL、版本、LangSmith
+2026-09-14,科大讯飞面经 线下面试武汉场 Agent研发工程师-Harness方向,https://www.nowcoder.com/feed/main/detail/671d2fa1d7c04322837ee1f5788dd69d,f0cabedb,LangGraph 的原理和核心组件、为什么用框架、为什么不用、自研还是开源
+2026-09-14,乐元素开心消消乐后端一面｜27届｜约 50 分钟,https://www.nowcoder.com/feed/main/detail/f68fc89f8e664c85825c4bec8657e0ad,eae9da7c,LangGraph 的原理和核心组件
+2026-09-14,OPPO秋招算法岗一面面经,https://www.nowcoder.com/feed/main/detail/2563e356e5f6407080a28113f5ba60be,b0cad122,为什么用框架、为什么不用、自研还是开源
+2026-09-15,美团AI Agent一面,https://www.nowcoder.com/feed/main/detail/50bcdc47e7754aa7be59b6318fea514b,a86042ad,LangChain 和 LangGraph 的区别、怎么选、为什么用框架、为什么不用、自研还是开源
+2026-09-15,字节前端-泛抖音一面面经,https://www.nowcoder.com/feed/main/detail/27ecaad483364bdaa0c64bc88c4248ca,af33e84c,LangChain 和 LangGraph 的区别、怎么选、项目里用了什么框架、怎么用
+2026-09-15,9.15 蚂蚁一面,https://www.nowcoder.com/feed/main/detail/754ac010a05e4090a05d7ba4d06c757f,1e372fd0,为什么用框架、为什么不用、自研还是开源
+2026-09-16,昇维旭软件开发一面面经,https://www.nowcoder.com/feed/main/detail/b9fc445cb2884ae987349bef46b44079,dba8e39b,LangGraph 的原理和核心组件
+2026-09-17,斑头雁（Agent实习生面试一面）,https://www.nowcoder.com/discuss/930139676764102656,7602ef83,项目里用了什么框架、怎么用
+2026-09-17,字节跳动 AI Agent研发工程师｜AI算力基础设施 27秋招面经,https://www.nowcoder.com/discuss/930155293864914944,b89b9ecb,LangChain 和 LangGraph 的区别、怎么选、了解哪些 Agent 框架、怎么选型、LangChain 本身：组件、LCEL、版本、LangSmith
+2026-09-17,去哪儿旅行 AI 面试 秋招 AI 应用开发,https://www.nowcoder.com/feed/main/detail/1a0fb83ab9b646d08c9615cc60f85787,d7f04b76,LangChain 和 LangGraph 的区别、怎么选
+2026-09-17,腾讯元宝 风控实习一面,https://www.nowcoder.com/feed/main/detail/12909ba0b0cf46e4b64b37c5f51228fb,e51de3cf,LangChain 本身：组件、LCEL、版本、LangSmith
+2026-09-21,千问AI研发一面凉经,https://www.nowcoder.com/feed/main/detail/ebf0ec03e5ee4fa8a140cc8d247b1e20,ab122843,LangChain 和 LangGraph 的区别、怎么选、LangGraph 的原理和核心组件
+2026-09-21,字节数据中台Agent全栈面经,https://www.nowcoder.com/feed/main/detail/fe77496948f74b4091ab4bb6e8156c8b,0fd6da60,LangChain 和 LangGraph 的区别、怎么选
+2026-09-21,满帮集团 27届全栈开发工程师一面面经,https://www.nowcoder.com/discuss/931583620966281216,0622bba6,了解哪些 Agent 框架、怎么选型
+2026-09-21,金蝶 Agent开发 一面,https://www.nowcoder.com/feed/main/detail/0cfe501739834deb90c2a1f741b7b7fe,3d2b847d,LangChain 和 LangGraph 的区别、怎么选
+2026-09-22,字节前端一面面经（剪映）,https://www.nowcoder.com/feed/main/detail/ffe074f01683402fb85c324430f2877d,4b446a86,为什么用框架、为什么不用、自研还是开源
+2026-09-23,【社招】腾讯一面面经,https://www.nowcoder.com/feed/main/detail/668c7f4007b44fc7b878f55eb01e6e11,781d4ba1,项目里用了什么框架、怎么用
+2026-09-23,【社招】腾讯二面面经,https://www.nowcoder.com/feed/main/detail/12b18eae310d4b7eadd896aef7f4a712,781d4ba1,了解哪些 Agent 框架、怎么选型
+2026-09-23,药明康德（AI数据方向-二面）,https://www.nowcoder.com/feed/main/detail/365904cd189149ffb52c36286ab23b37,7602ef83,LangChain 和 LangGraph 的区别、怎么选、LangGraph 的原理和核心组件、LangGraph 的持久化、中断和人工介入
+2026-09-23,百度后端开发一面凉经,https://www.nowcoder.com/discuss/932313667943616512,e6049ae2,了解哪些 Agent 框架、怎么选型
+2026-09-23,中兴未来领军计划AI算法一面,https://www.nowcoder.com/discuss/932316204088180736,9efe658a,了解哪些 Agent 框架、怎么选型
+2026-09-23,字节全栈（偏前端）一面,https://www.nowcoder.com/discuss/932335031505211392,06656f62,LangGraph 的持久化、中断和人工介入
+2026-09-24,27秋招-恒生电子AI面试-AI应用开发岗-26.9.23,https://www.nowcoder.com/feed/main/detail/e7981675c7a44b098d97e90a854f9c3c,7d1d1752,了解哪些 Agent 框架、怎么选型
+2026-09-24,9.15科大讯飞AI应用一面,https://www.nowcoder.com/feed/main/detail/aece93373f9c47ea95c831aef6471886,6c86aeea,为什么用框架、为什么不用、自研还是开源、了解哪些 Agent 框架、怎么选型
+2026-09-24,汇川技术面试,https://www.nowcoder.com/feed/main/detail/d52bb40644dd4aeb95387d3f601d6ca5,61dc3b4a,LangChain 和 LangGraph 的区别、怎么选
+2026-09-24,27秋招-恒生电子AI面试-AI应用开发岗-26.9.23,https://www.nowcoder.com/feed/main/detail/724b6bc0f02b42e58ff7397be51df3b5,d497c36b,LangChain 和 LangGraph 的区别、怎么选、了解哪些 Agent 框架、怎么选型
+2026-09-24,字节全栈二面-中国交易与广告：在空调房给我面出汗了😓,https://www.nowcoder.com/feed/main/detail/c3d462fb98c246e08510a2555ce5ba90,aaa6aabb,LangChain 和 LangGraph 的区别、怎么选、LangGraph 的持久化、中断和人工介入
+2026-09-24,字节剪映AI应用开发一面,https://www.nowcoder.com/feed/main/detail/7211e82c75284d23a89b569cd9dc289d,90d0b510,了解哪些 Agent 框架、怎么选型
+2026-09-25,科大讯飞 Agent开发 一面,https://www.nowcoder.com/feed/main/detail/ec89f399f5e24573a019238282a9b912,3d2b847d,LangGraph 的原理和核心组件
+2026-09-28,阿里云一面,https://www.nowcoder.com/feed/main/detail/ceade00d742046d0bef6bee7fe7a7aad,ab122843,LangGraph 的原理和核心组件、为什么用框架、为什么不用、自研还是开源
+2026-09-29,阿里云二面,https://www.nowcoder.com/feed/main/detail/640ec3ff1d7d4e9c8e42f5ededb1e4a6,ab122843,为什么用框架、为什么不用、自研还是开源、了解哪些 Agent 框架、怎么选型
+2026-09-29,百度 AIGC 多模态智能体算法工程师一面,https://www.nowcoder.com/feed/main/detail/5b720bd1dbb3489986697d6bcd0747f3,18e0206a,了解哪些 Agent 框架、怎么选型
+2026-09-30,浩鲸科技 秋招一面,https://www.nowcoder.com/discuss/934602158765277184,98eae2a4,了解哪些 Agent 框架、怎么选型
+2026-09-30,合肥某头部企业软件开发实习生面试问题汇总（时长1个小时）[道心破碎版],https://www.nowcoder.com/feed/main/detail/d2c3a96201704d98b060db827c0ca808,1def0551,LangChain 本身：组件、LCEL、版本、LangSmith
+2026-10-02,腾讯大模型算法岗一二面面经,https://www.nowcoder.com/feed/main/detail/744b588e62b444a19732eed3fa9aad1c,b0cad122,为什么用框架、为什么不用、自研还是开源
+2026-10-03,字节 260901 一面面经,https://www.nowcoder.com/feed/main/detail/fa50ef5521f84cb788f911cd31e5a98a,eafdbb55,为什么用框架、为什么不用、自研还是开源
+2026-10-04,阿里千问Agent开发二面,https://www.nowcoder.com/feed/main/detail/456b3698145c431dacdbe5a1ff7d057c,b0cad122,LangGraph 的原理和核心组件
+2026-10-07,秋招-字节跳动-抖音电商-Agent开发一/二/三面,https://www.nowcoder.com/discuss/937314680270311424,2b84dafa,为什么用框架、为什么不用、自研还是开源
+2026-10-09,高斯信息技术，ai开发工程师，一面,https://www.nowcoder.com/feed/main/detail/80a2ffb74adf42d9adec69ee3b7c73eb,98eae2a4,LangGraph 的原理和核心组件
+2026-10-10,b站Java开发一面,https://www.nowcoder.com/discuss/938405156461215744,4b7f262f,了解哪些 Agent 框架、怎么选型
+2026-10-10,恒生电子AI应用开发（杭州）一面面经,https://www.nowcoder.com/feed/main/detail/f674f0f958c644629f024f95c7c104b6,dba8e39b,为什么用框架、为什么不用、自研还是开源、了解哪些 Agent 框架、怎么选型
+2026-10-10,顺丰 java后端 一面,https://www.nowcoder.com/feed/main/detail/f69668dcd05a40628dfcb61e0704247a,ee1f973f,LangGraph 的原理和核心组件
+2026-10-12,美团一面全栈开发日常实习面经,https://www.nowcoder.com/feed/main/detail/95e9fc44397d4118ba3946ef0d33b6da,a1300121,为什么用框架、为什么不用、自研还是开源
+2026-10-12,某某大厂 一二三面 测试开发岗,https://www.nowcoder.com/feed/main/detail/7e8a226e2ecb42dc8a5fcd4c7659acbe,d4bf6ce7,LangGraph 的原理和核心组件、LangChain 本身：组件、LCEL、版本、LangSmith
+2026-10-13,10.13 上海初创小厂面经,https://www.nowcoder.com/discuss/939554787337441280,63f0168a,项目里用了什么框架、怎么用
+2026-10-14,美团和阿里二面问题（主要都是在问nexus-agent-pro）,https://www.nowcoder.com/feed/main/detail/a9e773c96cae4a8ebbca23d84f59cb8c,c0cd28d8,为什么用框架、为什么不用、自研还是开源
+2026-10-15,猎聘面经,https://www.nowcoder.com/feed/main/detail/9416ce6a43584ad59807737c042f6e1a,0393a572,LangGraph 的原理和核心组件、项目里用了什么框架、怎么用
+2026-10-17,网易agent开发岗一面,https://www.nowcoder.com/feed/main/detail/bad72b1323274ad5b172039f48bfa4b1,850b1a68,了解哪些 Agent 框架、怎么选型、项目里用了什么框架、怎么用
+2026-10-17,网易云音乐——全栈开发岗位技术面总结整理,https://www.nowcoder.com/discuss/940922425963708416,81cd0d4d,LangChain 和 LangGraph 的区别、怎么选
+2026-10-17,科大讯飞 AI全栈开发 一面,https://www.nowcoder.com/feed/main/detail/28c95d580a13429c9aa43fd0fed2f1d7,3d2b847d,了解哪些 Agent 框架、怎么选型
+2026-10-17,携程agent一面,https://www.nowcoder.com/feed/main/detail/9f492f65706f42ed85ecc2d294690638,ab122843,LangChain 和 LangGraph 的区别、怎么选
+2026-10-18,九方智投一面凉经,https://www.nowcoder.com/discuss/941422536590434304,f8140ee2,LangChain 和 LangGraph 的区别、怎么选、LangGraph 的持久化、中断和人工介入

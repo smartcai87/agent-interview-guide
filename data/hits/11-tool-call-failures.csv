@@ -1,0 +1,40 @@
+发帖日期,标题,链接,作者（哈希）,问法分类
+2026-08-18,拼多多提前批AI Agent一面面经,https://www.nowcoder.com/feed/main/detail/328260668ec94ebda5c84de205d13a58,6f4dcb28,模型调用本身失败、限流、超时
+2026-08-18,途游Agent二面凉经，难哭了😭,https://www.nowcoder.com/feed/main/detail/eccda50b085b44b0852c580c68a871b9,e44cf9a0,工具调用失败、超时怎么处理：重试、降级、兜底、子 Agent 或某一步崩了、超时了：容错、恢复
+2026-08-21,oppo 一面,https://www.nowcoder.com/feed/main/detail/5a94fd0b4f924b8b903f28087b28d701,3ff8a1ca,工具调用失败、超时怎么处理：重试、降级、兜底、参数不对、格式非法：校验、纠错、怎么让模型少出错
+2026-08-21,百度 广告投放 | 27秋招 大模型研发工程师 二面问题,https://www.nowcoder.com/discuss/920349833402011648,b89b9ecb,失败后无限重试、死循环怎么防
+2026-08-25,双非本 Agent应用开发岗：从月薪9K到17K的华为OD上岸面经,https://www.nowcoder.com/discuss/921761916530196480,41e0cf84,工具调用失败、超时怎么处理：重试、降级、兜底
+2026-08-26,小厂全栈面经（偏向前端）,https://www.nowcoder.com/feed/main/detail/b7a11a657f574ee6867f8752de0d52c7,46c48464,工具调用失败、超时怎么处理：重试、降级、兜底、参数不对、格式非法：校验、纠错、怎么让模型少出错
+2026-08-27,8.26 小米 后端Java一面凉经 45min,https://www.nowcoder.com/feed/main/detail/ec9340e947aa4613a284688e00ec4f5d,40952c4f,调错了工具、不该调的调了：怎么发现和拦住
+2026-09-03,抖音电商后端开发一面凉经,https://www.nowcoder.com/discuss/925065999378829312,9efe658a,工具调用失败、超时怎么处理：重试、降级、兜底、失败后无限重试、死循环怎么防
+2026-09-03,阿里边缘bu 秋招一面 （已过）,https://www.nowcoder.com/feed/main/detail/bdebbb6088b6405e9eb2bd2c345acb6e,e953ad3e,重试会不会重复执行：幂等、副作用、结果不明
+2026-09-04,字节跳动9.3 Agent开发一面面经,https://www.nowcoder.com/discuss/925342611194286080,6d9edc25,参数不对、格式非法：校验、纠错、怎么让模型少出错
+2026-09-06,百度Agent一面,https://www.nowcoder.com/feed/main/detail/72858aade19d443facc870fea8bb134f,4a1a8e81,工具调用失败、超时怎么处理：重试、降级、兜底、参数不对、格式非法：校验、纠错、怎么让模型少出错、并行调用、工具之间有依赖、部分失败、重试会不会重复执行：幂等、副作用、结果不明
+2026-09-07,9.7百度agent开发日常实习面经,https://www.nowcoder.com/feed/main/detail/bb8c28105f364770b57ff5eb5649cc60,4dcdf9d3,工具调用失败、超时怎么处理：重试、降级、兜底
+2026-09-10,美团AI后端一面,https://www.nowcoder.com/discuss/927579574932705280,9d1cdc93,工具调用失败、超时怎么处理：重试、降级、兜底、调错了工具、不该调的调了：怎么发现和拦住、重试会不会重复执行：幂等、副作用、结果不明
+2026-09-12,韶音AI应用开发一面,https://www.nowcoder.com/feed/main/detail/11e40634018b47a7974bf5c96605024c,ab122843,参数不对、格式非法：校验、纠错、怎么让模型少出错
+2026-09-13,北京金山数娱 AI应用开发 一面,https://www.nowcoder.com/feed/main/detail/8f0f005a1f7a48958ac5f07bea3c5d88,ffb99768,工具调用失败、超时怎么处理：重试、降级、兜底、失败后无限重试、死循环怎么防、调错了工具、不该调的调了：怎么发现和拦住
+2026-09-14,小红书 Agentic 端侧推理优化实习生一面,https://www.nowcoder.com/feed/main/detail/7d354aa6146d467a92bf1132dd33438f,4d319f7e,工具调用失败、超时怎么处理：重试、降级、兜底、参数不对、格式非法：校验、纠错、怎么让模型少出错
+2026-09-15,9.15 蚂蚁一面,https://www.nowcoder.com/feed/main/detail/754ac010a05e4090a05d7ba4d06c757f,1e372fd0,参数不对、格式非法：校验、纠错、怎么让模型少出错
+2026-09-15,美团AI Agent一面,https://www.nowcoder.com/feed/main/detail/50bcdc47e7754aa7be59b6318fea514b,a86042ad,工具调用失败、超时怎么处理：重试、降级、兜底
+2026-09-18,Agent 开发面经,https://www.nowcoder.com/discuss/930572525178748928,14a52053,工具调用失败、超时怎么处理：重试、降级、兜底、参数不对、格式非法：校验、纠错、怎么让模型少出错、子 Agent 或某一步崩了、超时了：容错、恢复
+2026-09-21,千问AI研发一面凉经,https://www.nowcoder.com/feed/main/detail/ebf0ec03e5ee4fa8a140cc8d247b1e20,ab122843,工具调用失败、超时怎么处理：重试、降级、兜底、参数不对、格式非法：校验、纠错、怎么让模型少出错
+2026-09-22,字节前端一面面经（剪映）,https://www.nowcoder.com/feed/main/detail/ffe074f01683402fb85c324430f2877d,4b446a86,参数不对、格式非法：校验、纠错、怎么让模型少出错、失败后无限重试、死循环怎么防
+2026-09-22,拼多多 agent 一面凉经,https://www.nowcoder.com/feed/main/detail/4dd4b979b1f74625aaef3e7b975142ba,62ec7dd3,并行调用、工具之间有依赖、部分失败
+2026-09-22,杭州微链词元  AI应用开发,https://www.nowcoder.com/feed/main/detail/0fa200b70a5442f2aad559323802d889,46138f03,模型调用本身失败、限流、超时
+2026-09-23,百度Agent秋招算法岗一二面面经,https://www.nowcoder.com/feed/main/detail/8a52d4f70093426fb8fc32e6825466e3,b0cad122,子 Agent 或某一步崩了、超时了：容错、恢复
+2026-09-23,药明康德（AI数据方向-二面）,https://www.nowcoder.com/feed/main/detail/365904cd189149ffb52c36286ab23b37,7602ef83,调错了工具、不该调的调了：怎么发现和拦住、重试会不会重复执行：幂等、副作用、结果不明
+2026-09-24,27秋招-恒生电子AI面试-AI应用开发岗-26.9.23,https://www.nowcoder.com/feed/main/detail/e7981675c7a44b098d97e90a854f9c3c,7d1d1752,参数不对、格式非法：校验、纠错、怎么让模型少出错
+2026-09-24,9.15秋招东方财富AI应用一面,https://www.nowcoder.com/feed/main/detail/d406314e733c4fc8945637ce5d06cdcf,6c86aeea,并行调用、工具之间有依赖、部分失败
+2026-09-24,金9银10真的是28的天堂吗,https://www.nowcoder.com/feed/main/detail/c7bb3d5f19104b4b8d2c0866ca9655b4,29256828,工具调用失败、超时怎么处理：重试、降级、兜底
+2026-09-25,老虎国际后端实习一二面面经,https://www.nowcoder.com/discuss/933053709867577344,b0341f06,调错了工具、不该调的调了：怎么发现和拦住
+2026-09-28,阿里云一面,https://www.nowcoder.com/feed/main/detail/ceade00d742046d0bef6bee7fe7a7aad,ab122843,并行调用、工具之间有依赖、部分失败
+2026-09-29,阿里云二面,https://www.nowcoder.com/feed/main/detail/640ec3ff1d7d4e9c8e42f5ededb1e4a6,ab122843,工具调用失败、超时怎么处理：重试、降级、兜底
+2026-10-02,腾讯大模型算法岗一二面面经,https://www.nowcoder.com/feed/main/detail/21495a0c52c74f5bac93ae94129de7f6,69dc4860,失败路径怎么测、怎么评
+2026-10-09,虾皮秋招 研发工程师,https://www.nowcoder.com/feed/main/detail/dcb2bf1c6b7c4b6a9f4c095ba9329bce,31824c5e,工具调用失败、超时怎么处理：重试、降级、兜底
+2026-10-12,某某大厂 一二三面 测试开发岗,https://www.nowcoder.com/feed/main/detail/7e8a226e2ecb42dc8a5fcd4c7659acbe,d4bf6ce7,工具调用失败、超时怎么处理：重试、降级、兜底、失败后无限重试、死循环怎么防、模型调用本身失败、限流、超时、失败路径怎么测、怎么评
+2026-10-12,美团一面全栈开发日常实习面经,https://www.nowcoder.com/feed/main/detail/95e9fc44397d4118ba3946ef0d33b6da,a1300121,工具调用失败、超时怎么处理：重试、降级、兜底
+2026-10-16,滴滴企业级算法实习生 一面,https://www.nowcoder.com/feed/main/detail/ea411234bf9f4e129eb5b8711861d6a3,5922663b,失败后无限重试、死循环怎么防
+2026-10-16,网易互娱 AI应用开发 日常实习,https://www.nowcoder.com/feed/main/detail/683ffea1ead24f8d8539f6bab3b7b361,0fd6da60,模型调用本身失败、限流、超时
+2026-10-17,字节全栈二面面经,https://www.nowcoder.com/feed/main/detail/3cac2a5686f5478f849d7e64a5a2e124,da31a876,工具调用失败、超时怎么处理：重试、降级、兜底、子 Agent 或某一步崩了、超时了：容错、恢复
+2026-10-17,网易agent开发岗一面,https://www.nowcoder.com/feed/main/detail/bad72b1323274ad5b172039f48bfa4b1,850b1a68,工具调用失败、超时怎么处理：重试、降级、兜底、参数不对、格式非法：校验、纠错、怎么让模型少出错

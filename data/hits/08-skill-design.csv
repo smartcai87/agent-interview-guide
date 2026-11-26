@@ -1,0 +1,28 @@
+发帖日期,标题,链接,作者（哈希）,问法分类
+2026-10-17,字节 AI Agent 开发一面,https://www.nowcoder.com/feed/main/detail/9cd459d87a754e07a490ba7f1c03b495,e201bd8502,一、Skill 的本质、设计思想与定位（为什么不全塞进系统提示词）
+2026-10-17,字节全栈一二三四面面经,https://www.nowcoder.com/feed/main/detail/d8822fc2b4ae4b2fbdb03c95fa2a427d,3e8a7190c4,一、Skill 的本质、设计思想与定位（Skill 与普通 Prompt 跨会话复用的区别）
+2026-10-17,字节全栈二面,https://www.nowcoder.com/feed/main/detail/3cac2a5686f5478f849d7e64a5a2e124,9a14f02bc1,一、Skill 的本质、设计思想与定位（单 Agent 调多 Skill 与多 Agent 的边界）
+2026-10-16,网易互娱 AI 应用开发日常实习,https://www.nowcoder.com/feed/main/detail/683ffea1ead24f8d8539f6bab3b7b361,4f29a810d3,一、Skill 的本质、设计思想与定位（有了 MCP 为什么还需要 Skill）
+2026-10-15,猎聘面经,https://www.nowcoder.com/feed/main/detail/9416ce6a43584ad59807737c042f6e1a,d17fe46148,三、写好一个 Skill：描述、正文、踩坑清单与脚本分工（团队沉淀 Rules 与 Skills）
+2026-10-14,快手 AI 全栈一面,https://www.nowcoder.com/discuss/939918937486016512,732152010c,四、大规模 Skill 路由、评测、治理与自演进（Skills 怎么组织、识别和召回，相似提示词怎么保证准确率）
+2026-10-14,放生面经-百度,https://www.nowcoder.com/feed/main/detail/fc061fe55af84effb8014ed6c60db92d,9cc33eb322,二、渐进式加载：从发现、激活到上下文生命周期（Skill 按需加载怎么组合）
+2026-10-13,字节 Agent 全栈一面-Date 泛抖音,https://www.nowcoder.com/feed/main/detail/3d554c6d99e74b93a673fa9c39e9d113,81fd4dc20a,一、Skill 的本质、设计思想与定位（题单代表出处：Skill 怎么设计、由什么组成、怎么按需加载）
+2026-10-12,字节业务中台 AI 全栈日常实习,https://www.nowcoder.com/feed/main/detail/6ac5ba31705a4b64a407b087f39d5447,8d810cf94a,一、Skill 的本质、设计思想与定位 / 四、大规模 Skill 路由（SKILL 由哪些部分组成；100 个 Skill 和 100 个 MCP 如何处理）
+2026-10-12,蚂蚁 AI 应用研发一面,https://www.nowcoder.com/feed/main/detail/b4b8431d196a4e92b92b2b1b64c9d7d7,927f32bc88,四、大规模 Skill 路由、评测、治理与自演进（如何治理 Skill）
+2026-10-12,美团 Agent 一面,https://www.nowcoder.com/feed/main/detail/18fa4134edb14e8c901787ee5cd33ace,5c82e190a7,一、Skill 的本质、设计思想与定位（Skill、MCP、Function Calling、Workflow、SubAgent 在项目里怎么组合）
+2026-10-09,理想汽车 IT 全栈交付培养生一面,https://www.nowcoder.com/discuss/938122023392366592,670fb56fc7,二、渐进式加载：从发现、激活到上下文生命周期（Skill 是一开始就整个读进去吗；如何把经验沉淀共享）
+2026-10-04,阿里千问 Agent 开发二面,https://www.nowcoder.com/feed/main/detail/456b3698145c431dacdbe5a1ff7d057c,11612fc6bc,一、Skill 的本质、设计思想与定位（如何理解 Agent 体系中 Skills 的设计思想）
+2026-09-29,百度 AIGC 多模态智能体二面,https://www.nowcoder.com/feed/main/detail/2d033fd6daa04e2aaad2282b75531bbc,e42fa39081,四、大规模 Skill 路由、评测、治理与自演进（散功能属于 Skill 还是 Tool；扩展到几百或几千个时如何保证命中率）
+2026-09-24,9.18腾讯营销一面后端,https://www.nowcoder.com/feed/main/detail/c51f363514734218bcc5bb69fd655cd5,83e5446387,二、渐进式加载：从发现、激活到上下文生命周期（Skill 怎样被发现和按需加载、正文放在上下文什么位置、何时卸载、下一轮不带是否影响 Prefix Cache；SOP 沉淀）
+2026-09-24,9.15科大讯飞AI应用一面,https://www.nowcoder.com/feed/main/detail/aece93373f9c47ea95c831aef6471886,014be94e34,四、大规模 Skill 路由、评测、治理与自演进（Skill 路由评测评什么怎么做；路由差是否只改 description；Skill 很多或功能重叠怎么办）
+2026-09-24,9.15 秋招东方财富 AI 应用一面,https://www.nowcoder.com/feed/main/detail/d406314e733c4fc8945637ce5d06cdcf,a8cf838343,四、大规模 Skill 路由、评测、治理与自演进（为什么做 Skill 路由评测、正反例怎么构造、误路由原因、量化指标与放行阈值）
+2026-09-24,小红书 Product Engineer（AI与全栈方向）一面,https://www.nowcoder.com/feed/main/detail/70ad5ead2f784676b0b399eab877d3d4,8e296820ab,二、渐进式加载：从发现、激活到上下文生命周期（有没有写 Skill 补充上下文、了解渐进式加载吗）
+2026-09-22,美团后端开发一面,https://www.nowcoder.com/discuss/932016310274228224,7b59a841ef,二、渐进式加载：从发现、激活到上下文生命周期（意图识别后如何按场景装配 Skill 和 MCP）
+2026-09-18,携程 AI 应用开发二面,https://www.nowcoder.com/feed/main/detail/781cfc04e3bc4697acf0a5c913543a28,be3c0ffde4,四、大规模 Skill 路由、评测、治理与自演进（调整 Skill 后如何判断效果变好；质量检测 Skill 的规则来源与验证）
+2026-09-17,斑头雁 Agent 实习生面试一面,https://www.nowcoder.com/discuss/930139676764102656,a727a272ef,一、Skill 的本质与定位 / 二、渐进式加载（直接写进系统提示词也能实现为什么要拆出 Skills；模型怎么知道加载哪些 Skill；zip/文件夹形式如何实现加载）
+2026-09-11,小厂 AI Agent 工程师一面,https://www.nowcoder.com/discuss/927944523437674496,2641236183,四、大规模 Skill 路由、评测、治理与自演进（Runtime 里有 500～800 个 Skill 怎么管理、保证上下文健康与一次命中；Skill 自我优化/自我演进怎么设计）
+2026-09-08,阿里 Token Foundry 三面,https://www.nowcoder.com/feed/main/detail/bfd43b5c66784add8fbf5893c164697a,eb75731a65,三、写好一个 Skill：描述、正文、踩坑清单与脚本分工（实习业务中 Agent Skill 的设计与落地）
+2026-09-06,某中厂 AI 全栈一面（社招）,https://www.nowcoder.com/discuss/926232883432296448,15ffbc7c21,三、写好一个 Skill：描述、正文、踩坑清单与脚本分工（Skill 里哪些是固定的、哪些随观察动态调整）
+2026-08-31,蚂蚁复活赛 Agent 开发一面,https://www.nowcoder.com/feed/main/detail/39451cad5d2245b491d16778f2a9ca01,37a90fb0b7,三、写好一个 Skill：描述、正文、踩坑清单与脚本分工（openspec 和业务知识如何沉淀为可复用规范）
+2026-08-30,OPPO 27届 IT 开发一面,https://www.nowcoder.com/discuss/923561467092160512,b567891620,二、渐进式加载：从发现、激活到上下文生命周期（怎么理解 Skill 的渐进式加载，具体怎么实现）
+2026-08-28,27秋招懂车帝 AI Agent 一面,https://www.nowcoder.com/feed/main/detail/69e209d77a4647b7896ef3fd835239b6,c2309ab12f,一、Skill 的本质、设计思想与定位（Tool、Skill、Workflow、Agent 的职责边界；AGENTS.md 规则配置应包含哪些约束）

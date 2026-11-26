@@ -1,0 +1,43 @@
+# 许可协议说明 (License)
+
+本仓库包含两类内容，分别适用以下许可条款：
+
+## 1. 文章正文、图表与调研整理（CC BY-NC-SA 4.0）
+
+仓库内的面试题单、28 篇逐题详解、简历自查清单、原创配图与速记长图（作者：[@cxjwin](https://x.com/cxjwin)），采用 **[知识共享 署名-非商业性使用-相同方式共享 4.0 国际许可协议 (CC BY-NC-SA 4.0)](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.zh-hans)** 授权。
+
+**你可以自由地：**
+- **个人学习与备考**：在线阅读、克隆到本地、保存速记卡到手机。
+- **非商业转载与分享**：在博客、技术社区分享或引用部分内容，但**必须清晰署名原作者 `@cxjwin` 并附上本 GitHub 仓库链接**，且衍生内容须采用相同许可协议共享。
+
+**未经作者书面授权，严禁以下行为：**
+- 将本仓库内容（含洗稿、改写、录课、排版成 PDF/小册子）用于任何商业售卖、付费专栏、付费知识星球/社群引流或培训机构教材。
+- 抹去作者署名或出处链接的搬运。
+
+---
+
+## 2. 代码示例与构建脚本（MIT License）
+
+文章中的代码片段与 `scripts/` 目录下的构建工具采用 MIT 协议授权：
+
+MIT License
+
+Copyright (c) 2026 cxjwin
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.

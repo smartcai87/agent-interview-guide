@@ -1,0 +1,63 @@
+发帖日期,标题,链接,作者（哈希）,问法分类
+2026-08-18,拼多多提前批AI Agent一面面经,https://www.nowcoder.com/feed/main/detail/328260668ec94ebda5c84de205d13a58,5fbd701b,短期会话记忆怎么做、多 Agent、多用户、隐私
+2026-08-19,B站Agent二面,https://www.nowcoder.com/discuss/919630524673458176,23603631,整体怎么设计
+2026-08-24,27届秋招-腾讯WXG-微信读书-一面（已挂）,https://www.nowcoder.com/feed/main/detail/3ffc762437274543b6a8f5e2ea6fb535,ce82f714,整体怎么设计、状态持久化和会话恢复
+2026-08-24,虾皮Agent开发一面面经,https://www.nowcoder.com/feed/main/detail/79fe3fc8f8cb4c4d9beca478f4279e3a,337e0d55,怎么分层、分几种、什么该记、怎么进长期、短期会话记忆怎么做、存哪、怎么存、遗忘、过期、裁剪
+2026-08-27,8.26 小米 后端Java一面凉经 45min,https://www.nowcoder.com/feed/main/detail/ec9340e947aa4613a284688e00ec4f5d,a4b87c60,更新、冲突、纠错
+2026-08-27,27二本鼠鼠 秋招小记录 面了个不错的公司 声网,https://www.nowcoder.com/feed/main/detail/8716126d69254f70900aaed667860d84,51b9f64e,整体怎么设计
+2026-08-27,百度后端一面,https://www.nowcoder.com/feed/main/detail/d3fdf94bbee24c1f842e9af2f4d3bafb,bf6e40a7,整体怎么设计、多 Agent、多用户、隐私
+2026-08-28,蚂蚁 AI-Agent开发秋招一面面经,https://www.nowcoder.com/feed/main/detail/6490526c86124f92b79a993e171f7222,124f3bb8,存哪、怎么存、更新、冲突、纠错、怎么分层、分几种
+2026-08-28,百度-一面  后端 Go/Agent,https://www.nowcoder.com/discuss/922907945363349504,dee21713,整体怎么设计、怎么分层、分几种、怎么检索、什么时候取、更新、冲突、纠错、状态持久化和会话恢复
+2026-08-28,小鹏Agent开发实习一面面经,https://www.nowcoder.com/feed/main/detail/3832f2e0ba074b4782daa6ff7a65a1f9,28f5e273,什么该记、怎么进长期、存哪、怎么存
+2026-08-28,上海某独角兽小厂-AI全栈开发面经,https://www.nowcoder.com/feed/main/detail/6468c9ab07664b15901a3470fad6115f,bcbe8e92,效果怎么评估
+2026-08-29,百度agent一面,https://www.nowcoder.com/feed/main/detail/53542e2dcfd44b1d84b0ae55b4fc1b35,bf6e40a7,整体怎么设计、更新、冲突、纠错、和上下文窗口、RAG 的边界
+2026-08-31,字节AI应用开发一面面经(中国交易与广告),https://www.nowcoder.com/feed/main/detail/b34f6902e8544fe2953696ed52e49dba,7c7b42a9,整体怎么设计、和上下文窗口、RAG 的边界
+2026-09-02,2027届秋招 淘天技术一面面经,https://www.nowcoder.com/discuss/924497771812397056,9080e6ff,状态持久化和会话恢复
+2026-09-03,抖音电商Agent全栈开发工程师一面,https://www.nowcoder.com/discuss/925066865183858688,a5705c10,短期会话记忆怎么做
+2026-09-03,阿里边缘bu 秋招一面 （已过）,https://www.nowcoder.com/feed/main/detail/bdebbb6088b6405e9eb2bd2c345acb6e,854c6bb4,存哪、怎么存、状态持久化和会话恢复
+2026-09-06,【社招】【面经】9月初XX科技(中厂) AI全栈工程师（Agent应用）一面 挂,https://www.nowcoder.com/discuss/926232883432296448,12d68888,什么该记、怎么进长期
+2026-09-06,百度Agent一面,https://www.nowcoder.com/feed/main/detail/72858aade19d443facc870fea8bb134f,bdd4748a,整体怎么设计、状态持久化和会话恢复
+2026-09-07,9.7百度agent开发日常实习面经,https://www.nowcoder.com/feed/main/detail/bb8c28105f364770b57ff5eb5649cc60,e578435a,怎么分层、分几种
+2026-09-08,阿里 Token Foundry AI应用研发二面面经,https://www.nowcoder.com/feed/main/detail/ed25d2f60ddc4436b0139a7c52e62a61,70656ceb,状态持久化和会话恢复
+2026-09-10,腾讯AI全栈一面,https://www.nowcoder.com/feed/main/detail/5f08a2b54559471aac95ea8009d38403,03985434,和上下文窗口、RAG 的边界、短期会话记忆怎么做、效果怎么评估、整体怎么设计
+2026-09-11,9.8 小厂 agent开发实习 面经,https://www.nowcoder.com/feed/main/detail/2f4e4cde4e524a16aae5f55a89c49273,7901387c,整体怎么设计
+2026-09-11,【面经】【小厂zlrs】 AI Agent 工程师 一面,https://www.nowcoder.com/discuss/927944523437674496,12d68888,整体怎么设计、存哪、怎么存、怎么分层、分几种
+2026-09-16,快手日常实习 一面,https://www.nowcoder.com/feed/main/detail/5089cbce54834a7bb57ae2c69b7b9a89,854c6bb4,整体怎么设计
+2026-09-16,字节 Agent 秋招一面,https://www.nowcoder.com/discuss/929731481189044224,85889d95,短期会话记忆怎么做
+2026-09-17,蔚来-软件开发二面面经,https://www.nowcoder.com/feed/main/detail/9f92610c99b34894b35be91086df05a2,6d5f8116,整体怎么设计、怎么分层、分几种、和上下文窗口、RAG 的边界、存哪、怎么存、怎么检索、什么时候取
+2026-09-17,字节跳动 AI Agent研发工程师｜AI算力基础设施 27秋招面经,https://www.nowcoder.com/discuss/930155293864914944,60a1ce10,怎么分层、分几种、整体怎么设计
+2026-09-17,平安科技秋招后端全栈一面,https://www.nowcoder.com/feed/main/detail/4fac87164f41465d89102d636f4d1968,f6f05468,怎么分层、分几种
+2026-09-18,携程 AI 应用开发一面（已oc）,https://www.nowcoder.com/feed/main/detail/2b1c35eace4a4bb3bd88ee669f163793,425e6e8c,短期会话记忆怎么做
+2026-09-21,百度大模型算法岗一二面面经,https://www.nowcoder.com/feed/main/detail/15b32d64325d4c968096eba29076d75d,5c221a65,存哪、怎么存、怎么检索、什么时候取、怎么分层、分几种、多 Agent、多用户、隐私
+2026-09-21,9.21 蚂蚁二面,https://www.nowcoder.com/feed/main/detail/52b419448b854e24bbdf41ca9e6ffe06,fccd119e,和上下文窗口、RAG 的边界
+2026-09-22,9.22 阿里千问二面,https://www.nowcoder.com/feed/main/detail/5ff7b7fde8bc49eb960d5badde3ac623,fccd119e,多 Agent、多用户、隐私
+2026-09-23,百度Agent秋招算法岗一二面面经,https://www.nowcoder.com/feed/main/detail/8a52d4f70093426fb8fc32e6825466e3,5c221a65,存哪、怎么存、怎么检索、什么时候取、怎么分层、分几种、什么该记、怎么进长期、更新、冲突、纠错、效果怎么评估
+2026-09-23,携程agent开发一面（凉经）,https://www.nowcoder.com/feed/main/detail/0d590f82f4f243b180ee923860010b94,ec001c86,状态持久化和会话恢复
+2026-09-23,迅雷 Agent一面,https://www.nowcoder.com/discuss/932392798559432704,05dd08b6,更新、冲突、纠错、怎么检索、什么时候取
+2026-09-23,药明康德（AI数据方向-二面）,https://www.nowcoder.com/feed/main/detail/365904cd189149ffb52c36286ab23b37,b49a3f5b,多 Agent、多用户、隐私、状态持久化和会话恢复
+2026-09-23,快手大模型agent研发一面,https://www.nowcoder.com/discuss/932315325276618752,a5705c10,多 Agent、多用户、隐私、状态持久化和会话恢复
+2026-09-24,字节剪映AI应用开发一面,https://www.nowcoder.com/feed/main/detail/7211e82c75284d23a89b569cd9dc289d,a6ecf804,什么该记、怎么进长期
+2026-09-24,字节全栈二面-中国交易与广告：在空调房给我面出汗了😓,https://www.nowcoder.com/feed/main/detail/c3d462fb98c246e08510a2555ce5ba90,f1254eb7,状态持久化和会话恢复
+2026-09-25,字节国际化广告后端实习一二面凉经,https://www.nowcoder.com/discuss/933056720308305920,0007cf71,怎么分层、分几种、遗忘、过期、裁剪
+2026-09-25,【面经】字节/AI 应用工程师 一面挂经……,https://www.nowcoder.com/discuss/933023499399024640,fce39952,短期会话记忆怎么做、整体怎么设计
+2026-09-29,阿里云二面,https://www.nowcoder.com/feed/main/detail/640ec3ff1d7d4e9c8e42f5ededb1e4a6,bf6e40a7,怎么分层、分几种
+2026-09-29,百度 AIGC 多模态智能体算法工程师二面,https://www.nowcoder.com/feed/main/detail/2d033fd6daa04e2aaad2282b75531bbc,425e6e8c,怎么分层、分几种
+2026-09-30,度小满 - AI 全栈研发 - 一面,https://www.nowcoder.com/feed/main/detail/f9c29fa841664294b8ab7e9921072afd,011ea56d,状态持久化和会话恢复
+2026-09-30,度小满 - AI 全栈研发 - 二面,https://www.nowcoder.com/feed/main/detail/0bed1f22b62145f480d2c10c5ffd7951,011ea56d,遗忘、过期、裁剪、什么该记、怎么进长期、更新、冲突、纠错
+2026-10-01,度小满 - AI 全栈研发 - 三面,https://www.nowcoder.com/feed/main/detail/e98c29d76e854e2bbd1b40731d6ce715,011ea56d,整体怎么设计
+2026-10-03,经纬恒润ai应用开发一面面经,https://www.nowcoder.com/feed/main/detail/32d60ac358504e86aab2d634a15b996b,a5866862,整体怎么设计、怎么分层、分几种
+2026-10-06,虾皮agent开发一面,https://www.nowcoder.com/feed/main/detail/4d4b1c6d952942cea43417678fe5ea53,36ad0f88,什么该记、怎么进长期
+2026-10-09,(秋招) 10.09 - 理想汽车 - IT全栈交付培养生 - 一面面经,https://www.nowcoder.com/discuss/938122023392366592,11afcb30,和上下文窗口、RAG 的边界、什么该记、怎么进长期
+2026-10-09,10.8 pdd秋招 agent 一面,https://www.nowcoder.com/feed/main/detail/b7c5a262265f41e6ab95c008f7dd31de,b07283f5,怎么分层、分几种
+2026-10-12,美团Agent一面,https://www.nowcoder.com/feed/main/detail/18fa4134edb14e8c901787ee5cd33ace,bf6e40a7,整体怎么设计、怎么分层、分几种
+2026-10-12,美团一面全栈开发日常实习面经,https://www.nowcoder.com/feed/main/detail/95e9fc44397d4118ba3946ef0d33b6da,98a6b2f4,短期会话记忆怎么做、存哪、怎么存
+2026-10-12,字节业务中台AI全栈面经——日常实习,https://www.nowcoder.com/feed/main/detail/6ac5ba31705a4b64a407b087f39d5447,5e80bb5d,和上下文窗口、RAG 的边界、状态持久化和会话恢复
+2026-10-12,南方基金 AI应用大模型方向 笔面试梳理,https://www.nowcoder.com/feed/main/detail/0d707380326e4d8cbd3fa310c3f6f441,0a604ea8,整体怎么设计
+2026-10-13,网易互娱｜AI应用开发实习一面凉经,https://www.nowcoder.com/feed/main/detail/2d982457b8b94da09fab383e275de93d,966888c1,怎么分层、分几种、遗忘、过期、裁剪
+2026-10-13,联宝科技秋招AI应用开发AI面面经,https://www.nowcoder.com/feed/main/detail/15a413ed04ef43e0a3061a82bd5ff6bb,3d558c54,效果怎么评估
+2026-10-13,科大讯飞——飞凡计划面经,https://www.nowcoder.com/feed/main/detail/23401c14bf8f4fc2b4818f6cb8586049,6cfd1b56,多 Agent、多用户、隐私
+2026-10-14,10.14顺丰AI全栈二面,https://www.nowcoder.com/discuss/939846943163826176,835ddc46,短期会话记忆怎么做、什么该记、怎么进长期、怎么分层、分几种、存哪、怎么存
+2026-10-14,字节跳动 - Agent 研发 - 一面,https://www.nowcoder.com/feed/main/detail/0b91e9f5fbba4af4865c6fadc9a790e8,011ea56d,存哪、怎么存、怎么检索、什么时候取、和上下文窗口、RAG 的边界
+2026-10-15,猎聘面经,https://www.nowcoder.com/feed/main/detail/9416ce6a43584ad59807737c042f6e1a,467da94b,怎么分层、分几种
+2026-10-16,微店ai全栈一面,https://www.nowcoder.com/discuss/940646573107650560,2e686647,整体怎么设计、怎么分层、分几种、什么该记、怎么进长期
+2026-10-17,网易agent开发岗一面,https://www.nowcoder.com/feed/main/detail/bad72b1323274ad5b172039f48bfa4b1,36ad0f88,整体怎么设计、怎么分层、分几种

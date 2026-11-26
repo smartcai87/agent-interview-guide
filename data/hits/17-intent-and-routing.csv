@@ -1,0 +1,58 @@
+发帖日期,标题,链接,作者（哈希）,问法分类
+2026-08-18,哔哩哔哩AI应用岗agent开发一面,https://www.nowcoder.com/feed/main/detail/0df78025653d492d86cc7b7273c2a0c2,50e2a1be,意图识别怎么做：规则、小模型还是大模型
+2026-08-24,欢乐互娱前端开发实习生一面,https://www.nowcoder.com/feed/main/detail/359a1961cc6c4510864a727cb0754825,0f1d44b0,意图识别怎么做：规则、小模型还是大模型；闲聊、越界、归不进任何一类
+2026-08-24,小红书Agent开发实习生一面凉经，附百度Agent凉经,https://www.nowcoder.com/feed/main/detail/e319aadc79a9479397a6661a7f5ca088,55f03cf7,路由：交给哪个 Agent、节点、工作流
+2026-08-25,快手 效果营销 日常 二面 （已挂）,https://www.nowcoder.com/discuss/921722245028794368,89db9098,意图体系：分几层、怎么抽象
+2026-08-25,美团Agent开发一面凉经😭,https://www.nowcoder.com/feed/main/detail/1d067ce539c64d3988eabb9b646ef8a0,7070a2b7,路由：交给哪个 Agent、节点、工作流
+2026-08-27,8.26 小米 后端Java一面凉经 45min,https://www.nowcoder.com/feed/main/detail/ec9340e947aa4613a284688e00ec4f5d,40952c4f,路由：交给哪个 Agent、节点、工作流；怎么知道分得对：准确率、评测、阈值
+2026-08-28,百度-一面 后端 Go/Agent,https://www.nowcoder.com/discuss/922907945363349504,71f817fd,要不要单独做一层意图识别
+2026-08-30,泛微网络智能化开发工程师面经,https://www.nowcoder.com/discuss/923615478944104448,409b4c44,多模型路由和切换
+2026-09-02,小鹏汽车AI全栈产品研发培训生一面面经,https://www.nowcoder.com/feed/main/detail/ff967cd4e7384b26b38823025297450b,dba8e39b,口语化、错别字、模糊、信息不全
+2026-09-02,2027届秋招 淘天技术一面面经,https://www.nowcoder.com/discuss/924497771812397056,7ea2cd2a,路由：交给哪个 Agent、节点、工作流
+2026-09-03,启云方AI Agent一面凉经,https://www.nowcoder.com/feed/main/detail/fea2d18bd59a421da7d16fe16223d38c,dba8e39b,要不要单独做一层意图识别
+2026-09-03,字节二面（Trae）,https://www.nowcoder.com/discuss/924821959647440896,c98bb492,意图识别怎么做：规则、小模型还是大模型
+2026-09-05,双非前端字节二面,https://www.nowcoder.com/discuss/925810899087101952,9b07f40d,意图识别怎么做：规则、小模型还是大模型
+2026-09-06,百度Agent一面,https://www.nowcoder.com/feed/main/detail/72858aade19d443facc870fea8bb134f,4a1a8e81,多模型路由和切换
+2026-09-07,快手 AI 全栈二面,https://www.nowcoder.com/discuss/926528416512315392,9d1cdc93,意图识别怎么做：规则、小模型还是大模型；路由：交给哪个 Agent、节点、工作流；Skill 路由：怎么选对、重叠了怎么办；怎么知道分得对：准确率、评测、阈值
+2026-09-07,要务科技-面筋,https://www.nowcoder.com/discuss/926539013991796736,d17c9458,识别错了怎么办
+2026-09-08,百度Agent Harness 研发工程师 - 9月8日 - 一面 - 秋招,https://www.nowcoder.com/discuss/926928449204129792,e4547065,多模型路由和切换
+2026-09-09,阿里优酷二面（已过）,https://www.nowcoder.com/feed/main/detail/13bdf306b95f4cc9b6fafeec2e74ad70,e953ad3e,多模型路由和切换
+2026-09-10,美团AI后端一面,https://www.nowcoder.com/discuss/927579574932705280,9d1cdc93,Skill 路由：怎么选对、重叠了怎么办；识别错了怎么办
+2026-09-10,腾讯AI全栈一面,https://www.nowcoder.com/feed/main/detail/5f08a2b54559471aac95ea8009d38403,e4c90d91,意图识别怎么做：规则、小模型还是大模型
+2026-09-13,北京金山数娱 AI应用开发 一面,https://www.nowcoder.com/feed/main/detail/8f0f005a1f7a48958ac5f07bea3c5d88,ffb99768,意图识别怎么做：规则、小模型还是大模型
+2026-09-14,小红书 Agentic 端侧推理优化实习生一面,https://www.nowcoder.com/feed/main/detail/7d354aa6146d467a92bf1132dd33438f,4d319f7e,要不要单独做一层意图识别
+2026-09-14,美团 AI 后端二面,https://www.nowcoder.com/discuss/929087871779110912,9d1cdc93,Skill 路由：怎么选对、重叠了怎么办；怎么知道分得对：准确率、评测、阈值
+2026-09-15,9.14字节抖音电商客户端一面,https://www.nowcoder.com/feed/main/detail/9d9259986b304b749bc8ab07c20365c9,f1f42af1,路由：交给哪个 Agent、节点、工作流
+2026-09-15,智谱ai native builder实习一面,https://www.nowcoder.com/discuss/929419257438302208,ab20ca0b,意图识别怎么做：规则、小模型还是大模型；路由：交给哪个 Agent、节点、工作流
+2026-09-21,网易雷火全栈一面凉经,https://www.nowcoder.com/feed/main/detail/e8cbb7c2f44243bb9bff15f9de75e4f9,ee2023bc,路由：交给哪个 Agent、节点、工作流
+2026-09-22,去哪儿一面,https://www.nowcoder.com/discuss/931958559204470784,9d1cdc93,Skill 路由：怎么选对、重叠了怎么办；闲聊、越界、归不进任何一类
+2026-09-22,9.20 汇川技术 数字化全栈工程师 一面,https://www.nowcoder.com/feed/main/detail/28032c48a90c4f69827704deb3fae34c,10a8b96d,要不要单独做一层意图识别
+2026-09-22,美团后端开发一面,https://www.nowcoder.com/discuss/932016310274228224,4b7f262f,意图识别怎么做：规则、小模型还是大模型；Skill 路由：怎么选对、重叠了怎么办
+2026-09-23,字节Agent开发后端 日常实习一面凉面,https://www.nowcoder.com/discuss/932295617999622144,99e2b83e,口语化、错别字、模糊、信息不全
+2026-09-23,字节后端一面,https://www.nowcoder.com/feed/main/detail/6b68d99d9ff74e4f920d7527a8fb27c0,589e7d12,意图识别怎么做：规则、小模型还是大模型
+2026-09-23,淘天供应链ai应用研发一面,https://www.nowcoder.com/feed/main/detail/8656f1483ebd441bac7c17c313e5394a,7b3882a1,Skill 路由：怎么选对、重叠了怎么办
+2026-09-23,【社招】腾讯三面面经,https://www.nowcoder.com/feed/main/detail/431b4ca35c7f43909219d31aebba5b56,781d4ba1,意图识别怎么做：规则、小模型还是大模型；意图体系：分几层、怎么抽象
+2026-09-23,【社招】腾讯二面面经,https://www.nowcoder.com/feed/main/detail/12b18eae310d4b7eadd896aef7f4a712,781d4ba1,意图识别怎么做：规则、小模型还是大模型；怎么知道分得对：准确率、评测、阈值；一句话多个意图
+2026-09-23,迅雷 Agent一面,https://www.nowcoder.com/discuss/932392798559432704,dfe646c1,怎么知道分得对：准确率、评测、阈值；口语化、错别字、模糊、信息不全
+2026-09-24,9.15秋招东方财富AI应用一面,https://www.nowcoder.com/feed/main/detail/d406314e733c4fc8945637ce5d06cdcf,6c86aeea,Skill 路由：怎么选对、重叠了怎么办；怎么知道分得对：准确率、评测、阈值
+2026-09-24,9.15科大讯飞AI应用一面,https://www.nowcoder.com/feed/main/detail/aece93373f9c47ea95c831aef6471886,6c86aeea,Skill 路由：怎么选对、重叠了怎么办；怎么知道分得对：准确率、评测、阈值
+2026-09-30,度小满 - AI 全栈研发 - 一面,https://www.nowcoder.com/feed/main/detail/f9c29fa841664294b8ab7e9921072afd,47ff3afb,多模型路由和切换
+2026-09-30,度小满 - AI 全栈研发 - 二面,https://www.nowcoder.com/feed/main/detail/0bed1f22b62145f480d2c10c5ffd7951,47ff3afb,多模型路由和切换
+2026-09-30,影石移动端一面凉经,https://www.nowcoder.com/discuss/934609223642542080,98eae2a4,意图识别怎么做：规则、小模型还是大模型；路由：交给哪个 Agent、节点、工作流
+2026-09-30,快商通一面凉经 丨 大模型Agent全栈 9.30,https://www.nowcoder.com/feed/main/detail/36f96f0e0ff249e2b8025cbe9b19927d,e5ae1f5d,意图识别怎么做：规则、小模型还是大模型
+2026-09-30,快手支付测开--一面,https://www.nowcoder.com/feed/main/detail/718295cf6bc04889b8eef533756d6188,b96dd809,识别错了怎么办
+2026-09-30,浩鲸科技 秋招一面,https://www.nowcoder.com/discuss/934602158765277184,98eae2a4,意图识别怎么做：规则、小模型还是大模型；识别错了怎么办
+2026-10-02,腾讯大模型算法岗一二面面经,https://www.nowcoder.com/feed/main/detail/744b588e62b444a19732eed3fa9aad1c,b0cad122,怎么知道分得对：准确率、评测、阈值
+2026-10-03,字节 260901 一面面经,https://www.nowcoder.com/feed/main/detail/fa50ef5521f84cb788f911cd31e5a98a,eafdbb55,怎么知道分得对：准确率、评测、阈值；口语化、错别字、模糊、信息不全
+2026-10-03,经纬恒润ai应用开发一面面经,https://www.nowcoder.com/feed/main/detail/32d60ac358504e86aab2d634a15b996b,46e707c8,识别错了怎么办
+2026-10-10,10.10 无锡赫玛科技,https://www.nowcoder.com/feed/main/detail/24a0ee8b5d2c4d65aaf5fc1e18bfcc23,10a8b96d,意图识别怎么做：规则、小模型还是大模型；要不要单独做一层意图识别
+2026-10-11,字节内部跨转 抖音开放平台一面,https://www.nowcoder.com/feed/main/detail/f73acafa8a1d4123a3ec0324a446691f,f9b769ce,意图识别怎么做：规则、小模型还是大模型
+2026-10-12,美团Agent一面,https://www.nowcoder.com/feed/main/detail/18fa4134edb14e8c901787ee5cd33ace,ab122843,口语化、错别字、模糊、信息不全
+2026-10-12,美团一面全栈开发日常实习面经,https://www.nowcoder.com/feed/main/detail/95e9fc44397d4118ba3946ef0d33b6da,a1300121,Skill 路由：怎么选对、重叠了怎么办
+2026-10-13,科大讯飞——飞凡计划面经,https://www.nowcoder.com/feed/main/detail/23401c14bf8f4fc2b4818f6cb8586049,104afb6f,Skill 路由：怎么选对、重叠了怎么办；怎么知道分得对：准确率、评测、阈值
+2026-10-14,快手ai全栈一面,https://www.nowcoder.com/discuss/939918937486016512,4b7f262f,Skill 路由：怎么选对、重叠了怎么办
+2026-10-14,美团和阿里二面问题（主要都是在问nexus-agent-pro）,https://www.nowcoder.com/feed/main/detail/a9e773c96cae4a8ebbca23d84f59cb8c,c0cd28d8,路由：交给哪个 Agent、节点、工作流；识别错了怎么办
+2026-10-16,得物Java开发工程师二面凉经,https://www.nowcoder.com/discuss/940731081119092736,e6049ae2,意图识别怎么做：规则、小模型还是大模型
+2026-10-16,微店ai全栈一面,https://www.nowcoder.com/discuss/940646573107650560,ec115306,意图识别怎么做：规则、小模型还是大模型
+2026-10-17,携程agent一面,https://www.nowcoder.com/feed/main/detail/9f492f65706f42ed85ecc2d294690638,ab122843,路由：交给哪个 Agent、节点、工作流；怎么知道分得对：准确率、评测、阈值；识别错了怎么办；一句话多个意图
+2026-10-18,小厂Agent开发一面,https://www.nowcoder.com/feed/main/detail/51a65e9e02e949dbb52e90b5691a20f4,2f300d45,意图识别怎么做：规则、小模型还是大模型；意图体系：分几层、怎么抽象

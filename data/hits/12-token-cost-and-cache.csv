@@ -1,0 +1,60 @@
+发帖日期,标题,链接,作者（哈希）,问法分类
+2026-08-18,哔哩哔哩AI应用岗agent开发一面,https://www.nowcoder.com/feed/main/detail/0df78025653d492d86cc7b7273c2a0c2,50e2a1be,模型分层和路由：什么时候用小模型、路由依据、哪一步该用模型
+2026-08-18,得物 Golang 实习 一面,https://www.nowcoder.com/feed/main/detail/b0cfbf2920c44f6f975d3fb7f498327b,40e684d8,少送哪些 Token：工具定义、日志、历史
+2026-08-18,途游Agent二面凉经，难哭了😭,https://www.nowcoder.com/feed/main/detail/eccda50b085b44b0852c580c68a871b9,e44cf9a0,怎么控 Token 成本：手段、维度、有没有关注过、用量和计费：计费规则、一次任务多少 Token、一个月多少钱、怎么看消耗
+2026-08-24,虾皮Agent开发一面面经,https://www.nowcoder.com/feed/main/detail/79fe3fc8f8cb4c4d9beca478f4279e3a,cc91423f,应用层缓存、语义缓存、重复请求
+2026-08-24,阿里千问 一面 8.24,https://www.nowcoder.com/feed/main/detail/86f3fd8f9f604243851be5c14b630038,3ff8a1ca,模型分层和路由：什么时候用小模型、路由依据、哪一步该用模型、预算和限流：额度怎么管、超预算怎么办、循环烧钱
+2026-08-25,快手 效果营销 日常 二面 （已挂）,https://www.nowcoder.com/discuss/921722245028794368,89db9098,用量和计费：计费规则、一次任务多少 Token、一个月多少钱、怎么看消耗
+2026-08-25,美团Agent开发一面 日常,https://www.nowcoder.com/feed/main/detail/58159306df52463ab75d72daa80d66df,842c127f,Prompt Cache、KV Cache：是什么、命中率多高、怎么优化、不同 Agent 为什么不同
+2026-08-26,MINISO名创优品Agent开发实习一面,https://www.nowcoder.com/feed/main/detail/f844a4ac20be44bc9b3f756bd0ebb84c,55f03cf7,预算和限流：额度怎么管、超预算怎么办、循环烧钱
+2026-08-26,锐本科技前端秋招二面,https://www.nowcoder.com/feed/main/detail/7cd6e178faab4616900c1d3322a9d290,25d3bffe,模型分层和路由：什么时候用小模型、路由依据、哪一步该用模型
+2026-08-27,秋招元戎启行前端三面,https://www.nowcoder.com/feed/main/detail/d7a30a4061eb4da4acf5fca1d6a9b861,b7ad65db,应用层缓存、语义缓存、重复请求
+2026-08-28,小鹏Agent开发实习一面面经,https://www.nowcoder.com/feed/main/detail/3832f2e0ba074b4782daa6ff7a65a1f9,7070a2b7,省下来的数字怎么算：节省多少、和什么比、能不能说明效果
+2026-08-28,百度-一面  后端 Go/Agent,https://www.nowcoder.com/discuss/922907945363349504,71f817fd,省下来的数字怎么算：节省多少、和什么比、能不能说明效果、评测和分析本身的成本
+2026-08-30,字节跳动AI应用开发二面过经分享,https://www.nowcoder.com/feed/main/detail/7e8a821479a649fd914e449d312eeb95,9e6e3870,怎么控 Token 成本：手段、维度、有没有关注过
+2026-08-30,泛微网络智能化开发工程师面经,https://www.nowcoder.com/discuss/923615478944104448,409b4c44,模型分层和路由：什么时候用小模型、路由依据、哪一步该用模型
+2026-08-31,快手AI全栈一面,https://www.nowcoder.com/feed/main/detail/a30242712e8d456c839ff4223470f491,9d1cdc93,评测和分析本身的成本
+2026-09-01,8.27 虾皮agent开发一面,https://www.nowcoder.com/feed/main/detail/a4e300dd2c6c47ebb9804c024e8ce5ba,850b1a68,用量和计费：计费规则、一次任务多少 Token、一个月多少钱、怎么看消耗、模型分层和路由：什么时候用小模型、路由依据、哪一步该用模型
+2026-09-01,9.2 亚信安全 Agent 开发岗一面面经,https://www.nowcoder.com/feed/main/detail/00254f151d484eb89f8ab6781125d05a,10a8b96d,预算和限流：额度怎么管、超预算怎么办、循环烧钱
+2026-09-02,2027届秋招 淘天技术一面面经,https://www.nowcoder.com/discuss/924497771812397056,7ea2cd2a,KV Cache 原理（算法岗）
+2026-09-03,第三次去哪儿旅行一面，AI面试问的是前端吗？,https://www.nowcoder.com/feed/main/detail/2ed12b3fa1d4491f8bb029f99cf9de73,b6557e00,怎么控 Token 成本：手段、维度、有没有关注过
+2026-09-03,阿里边缘bu 秋招一面 （已过）,https://www.nowcoder.com/feed/main/detail/bdebbb6088b6405e9eb2bd2c345acb6e,e953ad3e,用量和计费：计费规则、一次任务多少 Token、一个月多少钱、怎么看消耗
+2026-09-04,27届游戏客户端秋招面经,https://www.nowcoder.com/feed/main/detail/8876c7c7aca94b4fa45766ffd65ef0ef,98eae2a4,怎么控 Token 成本：手段、维度、有没有关注过、模型分层和路由：什么时候用小模型、路由依据、哪一步该用模型
+2026-09-05,双非前端字节二面,https://www.nowcoder.com/discuss/925810899087101952,9b07f40d,模型分层和路由：什么时候用小模型、路由依据、哪一步该用模型
+2026-09-06,百度Agent一面,https://www.nowcoder.com/feed/main/detail/72858aade19d443facc870fea8bb134f,4a1a8e81,模型分层和路由：什么时候用小模型、路由依据、哪一步该用模型
+2026-09-07,快手 AI 全栈二面,https://www.nowcoder.com/discuss/926528416512315392,9d1cdc93,模型分层和路由：什么时候用小模型、路由依据、哪一步该用模型
+2026-09-08,百度Agent Harness 研发工程师 - 9月8日 - 一面 - 秋招,https://www.nowcoder.com/discuss/926928449204129792,e4547065,少送哪些 Token：工具定义、日志、历史
+2026-09-09,BIGO音频算法二面,https://www.nowcoder.com/discuss/927223254320676864,fedffa48,模型分层和路由：什么时候用小模型、路由依据、哪一步该用模型
+2026-09-10,"9.9快手电商后端实习   一面凉面(项目拷打,秒挂)",https://www.nowcoder.com/feed/main/detail/78fc3b815b4a4b3bb27d642fb53da16b,f1bb17d5,预算和限流：额度怎么管、超预算怎么办、循环烧钱
+2026-09-10,腾讯AI全栈一面,https://www.nowcoder.com/feed/main/detail/5f08a2b54559471aac95ea8009d38403,e4c90d91,省下来的数字怎么算：节省多少、和什么比、能不能说明效果
+2026-09-11,三七互娱线下面面经,https://www.nowcoder.com/feed/main/detail/cd9443129c2a4b05ad4e6b630bf46ad6,1651a906,Prompt Cache、KV Cache：是什么、命中率多高、怎么优化、不同 Agent 为什么不同、用量和计费：计费规则、一次任务多少 Token、一个月多少钱、怎么看消耗
+2026-09-13,北京金山数娱 AI应用开发 一面,https://www.nowcoder.com/feed/main/detail/8f0f005a1f7a48958ac5f07bea3c5d88,ffb99768,应用层缓存、语义缓存、重复请求
+2026-09-14,新旦智能 AI应用开发 一面,https://www.nowcoder.com/feed/main/detail/299d356b23044bf39fb29e7f8569761d,ffb99768,Prompt Cache、KV Cache：是什么、命中率多高、怎么优化、不同 Agent 为什么不同
+2026-09-16,字节算法（Agent）凉经,https://www.nowcoder.com/feed/main/detail/6d80836574e647d39eb9842dc4131ace,27d05908,省下来的数字怎么算：节省多少、和什么比、能不能说明效果
+2026-09-16,快手日常实习 一面,https://www.nowcoder.com/feed/main/detail/5089cbce54834a7bb57ae2c69b7b9a89,e953ad3e,怎么控 Token 成本：手段、维度、有没有关注过
+2026-09-19,度小满一面,https://www.nowcoder.com/feed/main/detail/41baab8c631647568203ebfaf3898574,da7b3ace,少送哪些 Token：工具定义、日志、历史
+2026-09-21,网易雷火全栈一面凉经,https://www.nowcoder.com/feed/main/detail/e8cbb7c2f44243bb9bff15f9de75e4f9,ee2023bc,应用层缓存、语义缓存、重复请求、模型分层和路由：什么时候用小模型、路由依据、哪一步该用模型
+2026-09-22,9.20 汇川技术 数字化全栈工程师 一面,https://www.nowcoder.com/feed/main/detail/28032c48a90c4f69827704deb3fae34c,10a8b96d,预算和限流：额度怎么管、超预算怎么办、循环烧钱
+2026-09-22,拼多多 agent 一面凉经,https://www.nowcoder.com/feed/main/detail/4dd4b979b1f74625aaef3e7b975142ba,62ec7dd3,压缩、卸载 Skill 会不会破坏缓存
+2026-09-22,淘天集团 Agent算法 一面,https://www.nowcoder.com/discuss/931957859154132992,d3fa1da1,Prompt Cache、KV Cache：是什么、命中率多高、怎么优化、不同 Agent 为什么不同、KV Cache 原理（算法岗）
+2026-09-23,【社招】腾讯一面面经,https://www.nowcoder.com/feed/main/detail/668c7f4007b44fc7b878f55eb01e6e11,781d4ba1,怎么控 Token 成本：手段、维度、有没有关注过、Prompt Cache、KV Cache：是什么、命中率多高、怎么优化、不同 Agent 为什么不同、压缩、卸载 Skill 会不会破坏缓存、省下来的数字怎么算：节省多少、和什么比、能不能说明效果
+2026-09-23,【社招】腾讯二面面经,https://www.nowcoder.com/feed/main/detail/12b18eae310d4b7eadd896aef7f4a712,781d4ba1,Prompt Cache、KV Cache：是什么、命中率多高、怎么优化、不同 Agent 为什么不同
+2026-09-23,中兴未来领军计划AI算法一面,https://www.nowcoder.com/discuss/932316204088180736,9efe658a,用量和计费：计费规则、一次任务多少 Token、一个月多少钱、怎么看消耗
+2026-09-23,药明康德（AI数据方向-二面）,https://www.nowcoder.com/feed/main/detail/365904cd189149ffb52c36286ab23b37,7602ef83,模型分层和路由：什么时候用小模型、路由依据、哪一步该用模型
+2026-09-24,27秋招-恒生电子AI面试-AI应用开发岗-26.9.23,https://www.nowcoder.com/feed/main/detail/724b6bc0f02b42e58ff7397be51df3b5,d497c36b,怎么控 Token 成本：手段、维度、有没有关注过、Prompt Cache、KV Cache：是什么、命中率多高、怎么优化、不同 Agent 为什么不同
+2026-09-24,9.14网易雷火游戏服务端二面,https://www.nowcoder.com/feed/main/detail/d51407ca38944fcf9530aaad8635e8b4,6c86aeea,省下来的数字怎么算：节省多少、和什么比、能不能说明效果
+2026-09-24,9.15快手二面AI应用,https://www.nowcoder.com/feed/main/detail/5356d768dc7a4c62a989ee425bef7b12,6c86aeea,怎么控 Token 成本：手段、维度、有没有关注过
+2026-09-24,9.15科大讯飞AI应用一面,https://www.nowcoder.com/feed/main/detail/aece93373f9c47ea95c831aef6471886,6c86aeea,压缩、卸载 Skill 会不会破坏缓存
+2026-09-24,9.18腾讯营销一面后端,https://www.nowcoder.com/feed/main/detail/c51f363514734218bcc5bb69fd655cd5,6c86aeea,压缩、卸载 Skill 会不会破坏缓存
+2026-09-24,字节全栈二面-中国交易与广告：在空调房给我面出汗了😓,https://www.nowcoder.com/feed/main/detail/c3d462fb98c246e08510a2555ce5ba90,aaa6aabb,模型分层和路由：什么时候用小模型、路由依据、哪一步该用模型
+2026-09-24,小红书 Product Engineer（AI与全栈方向）-社区工程 一面面经,https://www.nowcoder.com/feed/main/detail/70ad5ead2f784676b0b399eab877d3d4,15ec98ec,应用层缓存、语义缓存、重复请求
+2026-09-28,wxg一面，全方位拷打，已老实,https://www.nowcoder.com/feed/main/detail/b7811e3f8b5942a0b1eab4c1a9704d81,e428562b,怎么控 Token 成本：手段、维度、有没有关注过
+2026-09-30,度小满 - AI 全栈研发 - 一面,https://www.nowcoder.com/feed/main/detail/f9c29fa841664294b8ab7e9921072afd,47ff3afb,应用层缓存、语义缓存、重复请求、模型分层和路由：什么时候用小模型、路由依据、哪一步该用模型
+2026-10-02,字节大模型算法岗秋招一面,https://www.nowcoder.com/feed/main/detail/ef1c94ea060f4dfdbb2b8e28ed40c489,b0cad122,KV Cache 原理（算法岗）
+2026-10-06,百度大模型算法岗一二面面经,https://www.nowcoder.com/feed/main/detail/0024a4c85440443aacbda5f101c601a7,b0cad122,KV Cache 原理（算法岗）
+2026-10-14,美团和阿里二面问题（主要都是在问nexus-agent-pro）,https://www.nowcoder.com/feed/main/detail/a9e773c96cae4a8ebbca23d84f59cb8c,c0cd28d8,模型分层和路由：什么时候用小模型、路由依据、哪一步该用模型
+2026-10-16,二战作业帮AI应用开发实习,https://www.nowcoder.com/feed/main/detail/73bad9d11163476d8cfce0f26c1c04f5,0b6a8a3d,怎么控 Token 成本：手段、维度、有没有关注过
+2026-10-16,小红书日常一面,https://www.nowcoder.com/feed/main/detail/4ab62221668140c8bad86f75a4fb02d2,aaa6aabb,用量和计费：计费规则、一次任务多少 Token、一个月多少钱、怎么看消耗
+2026-10-16,滴滴企业级算法实习生 一面,https://www.nowcoder.com/feed/main/detail/ea411234bf9f4e129eb5b8711861d6a3,5922663b,KV Cache 原理（算法岗）
+2026-10-16,网易互娱 AI应用开发 日常实习,https://www.nowcoder.com/feed/main/detail/683ffea1ead24f8d8539f6bab3b7b361,0fd6da60,Prompt Cache、KV Cache：是什么、命中率多高、怎么优化、不同 Agent 为什么不同
+2026-10-18,28届Java后端实习面试,https://www.nowcoder.com/discuss/941324379416166400,02435dbd,用量和计费：计费规则、一次任务多少 Token、一个月多少钱、怎么看消耗

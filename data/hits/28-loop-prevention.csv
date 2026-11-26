@@ -1,0 +1,29 @@
+发帖日期,标题,链接,作者（哈希）,问法分类
+2026-08-18,哔哩哔哩AI应用岗agent开发一面,https://www.nowcoder.com/feed/main/detail/0df78025653d492d86cc7b7273c2a0c2,50e2a1be,怎么防死循环
+2026-08-20,b站测开一面（凉经）,https://www.nowcoder.com/feed/main/detail/44d088a151964a17bf46d7b776313253,b027bf59,怎么防死循环；没到上限就在重复或空转
+2026-08-21,百度 广告投放 | 27秋招 大模型研发工程师 二面问题,https://www.nowcoder.com/discuss/920349833402011648,b89b9ecb,失败后反复重试
+2026-08-24,欢乐互娱前端开发实习生一面,https://www.nowcoder.com/feed/main/detail/359a1961cc6c4510864a727cb0754825,0f1d44b0,没到上限就在重复或空转
+2026-08-24,京东后端一面,https://www.nowcoder.com/discuss/921407941951922176,1ce580bc,终止条件和上限
+2026-08-26,MINISO名创优品Agent开发实习一面,https://www.nowcoder.com/feed/main/detail/f844a4ac20be44bc9b3f756bd0ebb84c,55f03cf7,怎么防死循环
+2026-08-30,0721百度后端开发一面（海外AI产品）,https://www.nowcoder.com/feed/main/detail/e85010df058348e7bf91fcc2172e0cd8,11da26bc,怎么防死循环
+2026-08-31,中兴软开一面,https://www.nowcoder.com/feed/main/detail/0b39815babfb47108464ffabdf929eba,ab122843,子 Agent 和多 Agent 之间的循环
+2026-08-31,快手AI全栈一面,https://www.nowcoder.com/feed/main/detail/a30242712e8d456c839ff4223470f491,9d1cdc93,终止条件和上限
+2026-09-03,抖音电商后端开发一面凉经,https://www.nowcoder.com/discuss/925065999378829312,9efe658a,怎么防死循环
+2026-09-08,阿里 Token Foundry AI应用研发三面面经（三面挂）,https://www.nowcoder.com/feed/main/detail/bfd43b5c66784add8fbf5893c164697a,98eae2a4,怎么防死循环；没到上限就在重复或空转
+2026-09-08,阿里 Token Foundry AI应用研发二面面经,https://www.nowcoder.com/feed/main/detail/ed25d2f60ddc4436b0139a7c52e62a61,98eae2a4,子 Agent 和多 Agent 之间的循环
+2026-09-10,"9.9快手电商后端实习   一面凉面(项目拷打,秒挂)",https://www.nowcoder.com/feed/main/detail/78fc3b815b4a4b3bb27d642fb53da16b,f1bb17d5,终止条件和上限；子 Agent 和多 Agent 之间的循环
+2026-09-14,科大讯飞面经 线下面试武汉场 Agent研发工程师-Harness方向,https://www.nowcoder.com/feed/main/detail/671d2fa1d7c04322837ee1f5788dd69d,f0cabedb,终止条件和上限
+2026-09-14,美团 AI 后端二面,https://www.nowcoder.com/discuss/929087871779110912,9d1cdc93,终止条件和上限
+2026-09-21,千问AI研发一面凉经,https://www.nowcoder.com/feed/main/detail/ebf0ec03e5ee4fa8a140cc8d247b1e20,ab122843,终止条件和上限；没到上限就在重复或空转
+2026-09-22,字节前端一面面经（剪映）,https://www.nowcoder.com/feed/main/detail/ffe074f01683402fb85c324430f2877d,4b446a86,终止条件和上限；没到上限就在重复或空转
+2026-09-23,药明康德（AI数据方向-二面）,https://www.nowcoder.com/feed/main/detail/365904cd189149ffb52c36286ab23b37,7602ef83,子 Agent 和多 Agent 之间的循环
+2026-09-23,百度后端开发一面凉经,https://www.nowcoder.com/discuss/932313667943616512,e6049ae2,怎么防死循环
+2026-09-23,中兴未来领军计划AI算法一面,https://www.nowcoder.com/discuss/932316204088180736,9efe658a,终止条件和上限
+2026-09-25,字节国际化广告后端实习一二面凉经,https://www.nowcoder.com/discuss/933056720308305920,b0341f06,怎么防死循环；没到上限就在重复或空转；子 Agent 和多 Agent 之间的循环
+2026-09-28,阿里云一面,https://www.nowcoder.com/feed/main/detail/ceade00d742046d0bef6bee7fe7a7aad,ab122843,怎么防死循环
+2026-09-30,快手支付测开--一面,https://www.nowcoder.com/feed/main/detail/718295cf6bc04889b8eef533756d6188,b96dd809,没到上限就在重复或空转；失败后反复重试
+2026-10-01,美团秋招AI后端一面二面面经（食杂零售）,https://www.nowcoder.com/feed/main/detail/0fade3c42efb40e5ae3ca0dcfd3d4dfa,1bcb1197,终止条件和上限；子 Agent 和多 Agent 之间的循环
+2026-10-12,字节业务中台AI全栈面经——日常实习,https://www.nowcoder.com/feed/main/detail/6ac5ba31705a4b64a407b087f39d5447,7353e461,没到上限就在重复或空转
+2026-10-12,某某大厂 一二三面 测试开发岗,https://www.nowcoder.com/feed/main/detail/7e8a226e2ecb42dc8a5fcd4c7659acbe,d4bf6ce7,失败后反复重试
+2026-10-16,滴滴企业级算法实习生 一面,https://www.nowcoder.com/feed/main/detail/ea411234bf9f4e129eb5b8711861d6a3,5922663b,失败后反复重试
+2026-10-17,网易agent开发岗一面,https://www.nowcoder.com/feed/main/detail/bad72b1323274ad5b172039f48bfa4b1,850b1a68,怎么防死循环；终止条件和上限

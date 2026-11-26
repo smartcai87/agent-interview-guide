@@ -1,0 +1,77 @@
+发帖日期,标题,链接,作者（哈希）,问法分类
+2026-08-18,途游Agent二面凉经，难哭了😭,https://www.nowcoder.com/feed/main/detail/eccda50b085b44b0852c580c68a871b9,e44cf9a0,反过来：让 Agent 查线上问题
+2026-08-19,B站Agent二面,https://www.nowcoder.com/discuss/919630524673458176,79d7d1c6,分类、优先级、优化方向
+2026-08-20,b站测开一面（凉经）,https://www.nowcoder.com/feed/main/detail/44d088a151964a17bf46d7b776313253,b027bf59,可观测：Trace 记什么、谁来记、存哪、怎么用
+2026-08-20,百度 后端开发北京 秋招 二面 1h13min,https://www.nowcoder.com/discuss/920032929164578816,0ebad53e,反过来：让 Agent 查线上问题
+2026-08-23,深信服 agent 三面,https://www.nowcoder.com/feed/main/detail/b64e8fddbfc642ec9aa33bcdb9aab9aa,46718674,修完怎么防退化：回归、回放、灰度、回滚
+2026-08-24,小红书Agent开发实习生一面凉经，附百度Agent凉经,https://www.nowcoder.com/feed/main/detail/e319aadc79a9479397a6661a7f5ca088,55f03cf7,自进化：能不能自动回流
+2026-08-25,美团Agent开发一面 日常,https://www.nowcoder.com/feed/main/detail/58159306df52463ab75d72daa80d66df,842c127f,线上怎么发现问题，全量看不过来
+2026-08-26,MINISO名创优品Agent开发实习一面,https://www.nowcoder.com/feed/main/detail/f844a4ac20be44bc9b3f756bd0ebb84c,55f03cf7,防污染：错误经验别沉淀进去
+2026-08-27,秋招元戎启行前端三面,https://www.nowcoder.com/feed/main/detail/d7a30a4061eb4da4acf5fca1d6a9b861,b7ad65db,用户说不好，怎么定位到哪一层、线上怎么发现问题，全量看不过来
+2026-08-27,8.26 小米 后端Java一面凉经 45min,https://www.nowcoder.com/feed/main/detail/ec9340e947aa4613a284688e00ec4f5d,40952c4f,防污染：错误经验别沉淀进去
+2026-08-28,上海某独角兽小厂-AI全栈开发面经,https://www.nowcoder.com/feed/main/detail/6468c9ab07664b15901a3470fad6115f,f4b09831,可观测：Trace 记什么、谁来记、存哪、怎么用
+2026-08-28,27秋招懂车帝AI Agent一面面经,https://www.nowcoder.com/feed/main/detail/69e209d77a4647b7896ef3fd835239b6,cc91423f,分类、优先级、优化方向
+2026-08-28,百度-一面  后端 Go/Agent,https://www.nowcoder.com/discuss/922907945363349504,71f817fd,线上怎么发现问题，全量看不过来
+2026-08-28,百度秋招Agent一面二面三面面经(三面挂),https://www.nowcoder.com/feed/main/detail/b9521e2b51e04afeac0a3a32e13f4da9,1bcb1197,用户说不好，怎么定位到哪一层
+2026-09-01,8.27 虾皮agent开发一面,https://www.nowcoder.com/feed/main/detail/a4e300dd2c6c47ebb9804c024e8ce5ba,850b1a68,回流：反馈怎么收、错例回到哪、可观测：Trace 记什么、谁来记、存哪、怎么用
+2026-09-03,拼多多 agent 复活赛 一面,https://www.nowcoder.com/feed/main/detail/2109cf8eb0254507911fbf86bcbf51e4,46718674,分类、优先级、优化方向
+2026-09-03,阿里边缘bu 秋招一面 （已过）,https://www.nowcoder.com/feed/main/detail/bdebbb6088b6405e9eb2bd2c345acb6e,e953ad3e,可观测：Trace 记什么、谁来记、存哪、怎么用
+2026-09-05,作业帮一面 9.5,https://www.nowcoder.com/feed/main/detail/21ca46108ebf479fb8056c6e9f61d42f,3ff8a1ca,讲一个真实的 bad case
+2026-09-05,双非前端字节二面,https://www.nowcoder.com/discuss/925810899087101952,9b07f40d,分类、优先级、优化方向、回流：反馈怎么收、错例回到哪
+2026-09-06,百度Agent一面,https://www.nowcoder.com/feed/main/detail/72858aade19d443facc870fea8bb134f,4a1a8e81,可观测：Trace 记什么、谁来记、存哪、怎么用
+2026-09-06,0827-字节大模型应用开发(一面)-秋招,https://www.nowcoder.com/discuss/926086211272196096,e4547065,反过来：让 Agent 查线上问题
+2026-09-06,【社招】【面经】9月初XX科技(中厂) AI全栈工程师（Agent应用）一面 挂,https://www.nowcoder.com/discuss/926232883432296448,644e23b8,防污染：错误经验别沉淀进去
+2026-09-07,9.7百度agent开发日常实习面经,https://www.nowcoder.com/feed/main/detail/bb8c28105f364770b57ff5eb5649cc60,4dcdf9d3,可观测：Trace 记什么、谁来记、存哪、怎么用
+2026-09-07,格物致信（一面过，二面线下拒）,https://www.nowcoder.com/feed/main/detail/f68f0d54184944c391e0d7b6d1bb82c8,0acd5005,可观测：Trace 记什么、谁来记、存哪、怎么用
+2026-09-08,0908水滴质量秋招一面,https://www.nowcoder.com/feed/main/detail/13f249a698cb4672992eefb9003d5e07,e2208805,自进化：能不能自动回流
+2026-09-08,9.8百度AI测开一面,https://www.nowcoder.com/feed/main/detail/1992e19e6a3c401e9d07349988f5dbfd,de0661ac,用户说不好，怎么定位到哪一层、可观测：Trace 记什么、谁来记、存哪、怎么用
+2026-09-08,字节跳动-TikTok-Shop-后端开发一面（秋招）,https://www.nowcoder.com/feed/main/detail/7d69dfb74b0e4d90a3231a0283f8233f,db814381,用户说不好，怎么定位到哪一层
+2026-09-08,百度Agent Harness 研发工程师 - 9月8日 - 一面 - 秋招,https://www.nowcoder.com/discuss/926928449204129792,e4547065,反过来：让 Agent 查线上问题、讲一个真实的 bad case
+2026-09-08,阿里 Token Foundry AI应用研发二面面经,https://www.nowcoder.com/feed/main/detail/ed25d2f60ddc4436b0139a7c52e62a61,98eae2a4,讲一个真实的 bad case
+2026-09-09,蚂蚁 复活赛 agent开发 二面,https://www.nowcoder.com/feed/main/detail/beae35cec366487a918abee5421216f2,46718674,修完怎么防退化：回归、回放、灰度、回滚
+2026-09-09,27届广州某中小厂python后端实习面经，用的agent简历投的，已oc,https://www.nowcoder.com/feed/main/detail/fbd28b541e1b4f498a58e84efb7314cf,58ef4485,用户说不好，怎么定位到哪一层
+2026-09-11,9.8 小厂 agent开发实习 面经,https://www.nowcoder.com/feed/main/detail/2f4e4cde4e524a16aae5f55a89c49273,10a8b96d,讲一个真实的 bad case
+2026-09-11,【面经】【小厂zlrs】 AI Agent 工程师 一面,https://www.nowcoder.com/discuss/927944523437674496,644e23b8,自进化：能不能自动回流
+2026-09-12,韶音AI应用开发一面,https://www.nowcoder.com/feed/main/detail/11e40634018b47a7974bf5c96605024c,ab122843,讲一个真实的 bad case
+2026-09-12,美团容器平台JAVA开发（已挂）,https://www.nowcoder.com/feed/main/detail/91e3b76eabd140bdbed20dc43724b396,73ccdb44,反过来：让 Agent 查线上问题
+2026-09-13,北京金山数娱 AI应用开发 一面,https://www.nowcoder.com/feed/main/detail/8f0f005a1f7a48958ac5f07bea3c5d88,ffb99768,讲一个真实的 bad case
+2026-09-14,新旦智能 AI应用开发 一面,https://www.nowcoder.com/feed/main/detail/299d356b23044bf39fb29e7f8569761d,ffb99768,自进化：能不能自动回流
+2026-09-14,帆软后端二面,https://www.nowcoder.com/feed/main/detail/2eb0fa4d90a04b598d58d6d303de5010,ab122843,可观测：Trace 记什么、谁来记、存哪、怎么用、回流：反馈怎么收、错例回到哪
+2026-09-14,美团 AI 后端二面,https://www.nowcoder.com/discuss/929087871779110912,9d1cdc93,修完怎么防退化：回归、回放、灰度、回滚
+2026-09-14,0914 字节跳动一面 （AI Infra）,https://www.nowcoder.com/feed/main/detail/a1ce24c561874141abe6ba18a466f982,1d456086,修完怎么防退化：回归、回放、灰度、回滚
+2026-09-16,小米--后端--二面,https://www.nowcoder.com/discuss/929769764719775744,e6a7aba1,反过来：让 Agent 查线上问题
+2026-09-16,美团一面,https://www.nowcoder.com/feed/main/detail/9829290b37464ac99152a7b37ee9a2ba,3ff8a1ca,讲一个真实的 bad case
+2026-09-18,东方财富一面 挂,https://www.nowcoder.com/feed/main/detail/1de289019a1542659820e66c330795d1,5d066655,自进化：能不能自动回流
+2026-09-18,携程 AI 应用开发二面（已oc）,https://www.nowcoder.com/feed/main/detail/781cfc04e3bc4697acf0a5c913543a28,18e0206a,讲一个真实的 bad case
+2026-09-18,Agent 开发面经,https://www.nowcoder.com/discuss/930572525178748928,14a52053,用户说不好，怎么定位到哪一层、可观测：Trace 记什么、谁来记、存哪、怎么用
+2026-09-18,4399-agent开发面经,https://www.nowcoder.com/feed/main/detail/b040e00a505344deac8f0d2b4968b171,104afb6f,讲一个真实的 bad case
+2026-09-22,9.22 阿里千问二面,https://www.nowcoder.com/feed/main/detail/5ff7b7fde8bc49eb960d5badde3ac623,1e372fd0,可观测：Trace 记什么、谁来记、存哪、怎么用、自进化：能不能自动回流
+2026-09-22,(秋招) vivo线下面面经 - Agent开发,https://www.nowcoder.com/discuss/932016298563809280,38024701,讲一个真实的 bad case
+2026-09-22,字节 一面,https://www.nowcoder.com/feed/main/detail/b3e46272ca98477a9a58398cf4c02069,3ff8a1ca,修完怎么防退化：回归、回放、灰度、回滚
+2026-09-22,字节前端一面面经（剪映）,https://www.nowcoder.com/feed/main/detail/ffe074f01683402fb85c324430f2877d,4b446a86,用户说不好，怎么定位到哪一层
+2026-09-23,【社招】腾讯二面面经,https://www.nowcoder.com/feed/main/detail/12b18eae310d4b7eadd896aef7f4a712,781d4ba1,可观测：Trace 记什么、谁来记、存哪、怎么用
+2026-09-23,【社招】腾讯一面面经,https://www.nowcoder.com/feed/main/detail/668c7f4007b44fc7b878f55eb01e6e11,781d4ba1,可观测：Trace 记什么、谁来记、存哪、怎么用
+2026-09-23,淘天供应链ai应用研发一面,https://www.nowcoder.com/feed/main/detail/8656f1483ebd441bac7c17c313e5394a,7b3882a1,讲一个真实的 bad case
+2026-09-23,快手大模型agent研发一面,https://www.nowcoder.com/discuss/932315325276618752,9efe658a,可观测：Trace 记什么、谁来记、存哪、怎么用
+2026-09-23,美团-ai数据开发-一面,https://www.nowcoder.com/feed/main/detail/eb720e4af3184b03a532bb276a2a5044,104afb6f,分类、优先级、优化方向
+2026-09-30,影石移动端一面凉经,https://www.nowcoder.com/discuss/934609223642542080,98eae2a4,可观测：Trace 记什么、谁来记、存哪、怎么用
+2026-09-30,度小满 - AI 全栈研发 - 一面,https://www.nowcoder.com/feed/main/detail/f9c29fa841664294b8ab7e9921072afd,47ff3afb,回流：反馈怎么收、错例回到哪
+2026-10-01,美团秋招AI后端一面二面面经（食杂零售）,https://www.nowcoder.com/feed/main/detail/0fade3c42efb40e5ae3ca0dcfd3d4dfa,1bcb1197,讲一个真实的 bad case、回流：反馈怎么收、错例回到哪
+2026-10-02,9.24 普通の快手一面（发券）,https://www.nowcoder.com/feed/main/detail/02dac811205448be9c3b0f146dd68f8b,5b2186e0,用户说不好，怎么定位到哪一层、可观测：Trace 记什么、谁来记、存哪、怎么用
+2026-10-03,字节 260901 一面面经,https://www.nowcoder.com/feed/main/detail/fa50ef5521f84cb788f911cd31e5a98a,eafdbb55,回流：反馈怎么收、错例回到哪、修完怎么防退化：回归、回放、灰度、回滚、线上怎么发现问题，全量看不过来、可观测：Trace 记什么、谁来记、存哪、怎么用
+2026-10-05,阿里云 Agent开发 一二面,https://www.nowcoder.com/feed/main/detail/fee780e1140147fbbad0f23a74e265c6,8568a70a,自进化：能不能自动回流
+2026-10-09,(秋招) 10.09 - 理想汽车 - IT全栈交付培养生 - 一面面经,https://www.nowcoder.com/discuss/938122023392366592,38024701,回流：反馈怎么收、错例回到哪、自进化：能不能自动回流
+2026-10-09,10.8 pdd秋招 agent 一面,https://www.nowcoder.com/feed/main/detail/b7c5a262265f41e6ab95c008f7dd31de,62ec7dd3,回流：反馈怎么收、错例回到哪
+2026-10-10,10.10 无锡赫玛科技,https://www.nowcoder.com/feed/main/detail/24a0ee8b5d2c4d65aaf5fc1e18bfcc23,10a8b96d,反过来：让 Agent 查线上问题
+2026-10-10,同花顺一面 10.9,https://www.nowcoder.com/feed/main/detail/9bcb709926ff4fbdb522179049d5b6da,1e372fd0,反过来：让 Agent 查线上问题、可观测：Trace 记什么、谁来记、存哪、怎么用、分类、优先级、优化方向、线上怎么发现问题，全量看不过来
+2026-10-12,海底捞AI工程师实习生一面,https://www.nowcoder.com/feed/main/detail/17ac832a4f644705a52b007f351bd485,5922663b,讲一个真实的 bad case
+2026-10-12,美团Agent一面,https://www.nowcoder.com/feed/main/detail/18fa4134edb14e8c901787ee5cd33ace,ab122843,回流：反馈怎么收、错例回到哪
+2026-10-12,字节 二面 10.12,https://www.nowcoder.com/feed/main/detail/63e2f08340594129b803aa6e6ea43a5f,3ff8a1ca,用户说不好，怎么定位到哪一层
+2026-10-12,某某大厂 一二三面 测试开发岗,https://www.nowcoder.com/feed/main/detail/7e8a226e2ecb42dc8a5fcd4c7659acbe,d4bf6ce7,用户说不好，怎么定位到哪一层、修完怎么防退化：回归、回放、灰度、回滚
+2026-10-12,美团一面全栈开发日常实习面经,https://www.nowcoder.com/feed/main/detail/95e9fc44397d4118ba3946ef0d33b6da,a1300121,自进化：能不能自动回流、回流：反馈怎么收、错例回到哪
+2026-10-13,科大讯飞——飞凡计划面经,https://www.nowcoder.com/feed/main/detail/23401c14bf8f4fc2b4818f6cb8586049,104afb6f,自进化：能不能自动回流
+2026-10-15,广州卓越教育后端开发面经,https://www.nowcoder.com/feed/main/detail/84ff04f6ff2c4db2bcb62ee60bd6a784,1d801fb7,回流：反馈怎么收、错例回到哪
+2026-10-16,网易互娱 AI应用开发 日常实习,https://www.nowcoder.com/feed/main/detail/683ffea1ead24f8d8539f6bab3b7b361,0fd6da60,反过来：让 Agent 查线上问题
+2026-10-16,滴滴企业级算法实习生 一面,https://www.nowcoder.com/feed/main/detail/ea411234bf9f4e129eb5b8711861d6a3,5922663b,讲一个真实的 bad case
+2026-10-17,携程agent一面,https://www.nowcoder.com/feed/main/detail/9f492f65706f42ed85ecc2d294690638,ab122843,回流：反馈怎么收、错例回到哪
+2026-10-17,网易agent开发岗一面,https://www.nowcoder.com/feed/main/detail/bad72b1323274ad5b172039f48bfa4b1,850b1a68,用户说不好，怎么定位到哪一层

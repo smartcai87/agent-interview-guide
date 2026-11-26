@@ -1,0 +1,16 @@
+{
+  "name": "agent-interview-guide",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Agent 高频面试题指南：题单与 28 篇逐题详解（基于 332 场一手面经统计与复核）",
+  "scripts": {
+    "docs:dev": "vitepress dev .",
+    "docs:build": "vitepress build . && mkdir -p .vitepress/dist/data && cp -r data/hits .vitepress/dist/data/hits && cp LICENSE .vitepress/dist/LICENSE",
+    "docs:preview": "vitepress preview .",
+    "sync": "python3 scripts/sync_from_vault.py"
+  },
+  "devDependencies": {
+    "vitepress": "^1.6.3"
+  }
+}
