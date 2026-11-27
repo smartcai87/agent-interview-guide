@@ -1,6 +1,24 @@
+import { posix } from 'node:path'
 import { defineConfig } from 'vitepress'
 
 const base = process.env.VITEPRESS_BASE || '/'
+
+const rewrites = {
+  'README.md': 'index.md',
+  'cheatsheets/README.md': 'cheatsheets/index.md',
+  'data/README.md': 'data/index.md'
+}
+
+function rewrittenHref(href: string, page: string): string | undefined {
+  if (/^(?:[a-z][a-z\d+.-]*:|\/\/|[?#])/i.test(href)) return
+  const [, path, suffix] = /^([^?#]*)(.*)$/.exec(href)!
+  const source = path.startsWith('/')
+    ? posix.normalize(path).slice(1)
+    : posix.join(posix.dirname(page), path)
+  if (!Object.hasOwn(rewrites, source)) return
+  const index = rewrites[source as keyof typeof rewrites]
+  return '/' + index.replace(/index\.md$/, '') + suffix
+}
 
 export default defineConfig({
   lang: 'zh-CN',
@@ -10,10 +28,36 @@ export default defineConfig({
   cleanUrls: true,
   lastUpdated: true,
 
-  rewrites: {
-    'README.md': 'index.md',
-    'cheatsheets/README.md': 'cheatsheets/index.md',
-    'data/README.md': 'data/index.md'
+  rewrites,
+
+  // Keep the Markdown links working on GitHub; rewrite only the Pages output.
+  markdown: {
+    config(md) {
+      md.core.ruler.after('inline', 'rewritten-readme-links', ({ tokens, env }) => {
+        const page = env.relativePath
+        if (!page) return
+        function visit(items: typeof tokens) {
+          for (const token of items) {
+            if (token.type === 'link_open') {
+              const href = token.attrGet('href')
+              const route = href && rewrittenHref(href, page)
+              if (route) token.attrSet('href', route) // VitePress adds base.
+            } else if (token.type === 'html_inline' || token.type === 'html_block') {
+              // The card links inside <summary> are HTML, not Markdown links.
+              token.content = token.content.replace(
+                /(<a\s+[^>]*?\shref\s*=\s*|<a\s+href\s*=\s*)(["'])([^"']+)\2/gi,
+                (match, prefix, quote, href) => {
+                  const route = rewrittenHref(href, page)
+                  return route ? prefix + quote + base.replace(/\/$/, '') + route + quote : match
+                }
+              )
+            }
+            if (token.children) visit(token.children)
+          }
+        }
+        visit(tokens)
+      })
+    }
   },
 
   ignoreDeadLinks: [
