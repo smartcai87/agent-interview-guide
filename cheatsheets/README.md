@@ -2,7 +2,7 @@
 
 > [🏠 返回总目录](../README.md) ｜ [📋 完整题单](../00-question-bank.md) ｜ [🩺 简历自查清单](../self-check.md)
 
-这里汇总了系列中 **25 道高频题**文末配套的「面试答法」竖版速记长图（每张包含：**两分钟回答主线 + 项目准备要点 + 高频失分点**），方便拷贝到手机相册在面试前快速过一遍。
+这里汇总了系列中 **29 道题**文末配套的「面试答法」竖版速记长图（每张包含：**两分钟回答主线 + 项目准备要点 + 高频失分点**），方便拷贝到手机相册在面试前快速过一遍。
 
 > 注：第 01 题（RAG 链路）、第 02 题（AI Coding，含第 25 题）与第 15 题（RAG 排查）发布较早，未单独绘制竖版长图，可直接阅读对应文章末节的「面试怎么答」文字版。
 
@@ -10,12 +10,12 @@
 
 - **一、先搞清 Agent 是什么**：[21 怎么理解 Agent](#q21) · [09 Harness、Agent Loop、Runtime 是什么，怎么搭](#q09) · [27 Function Calling 的原理](#q27) · [07 Skill、MCP、Function Calling 的边界](#q07) · [08 Skill 怎么设计](#q08) · [18 MCP 原理和传输协议](#q18)
 - **二、上下文、记忆与成本**：[05 上下文太长怎么办](#q05) · [06 记忆怎么设计](#q06) · [12 Token 成本怎么控，缓存命中率为什么不同](#q12) · [26 System Prompt 怎么设计、怎么调](#q26)
-- **三、架构与编排怎么选**：[23 Workflow 和 Agent 怎么选](#q23) · [14 ReAct 和 Plan-and-Execute](#q14) · [03 为什么要多 Agent](#q03) · [17 意图识别和路由](#q17) · [10 LangGraph、LangChain](#q10)
+- **三、架构与编排怎么选**：[23 Workflow 和 Agent 怎么选](#q23) · [14 ReAct 和 Plan-and-Execute](#q14) · [03 为什么要多 Agent](#q03) · [17 意图识别和路由](#q17) · [10 LangGraph、LangChain](#q10) · [33 Java 和 Go 做 Agent](#q33)
 - **四、让输出靠得住**：[22 结构化输出](#q22) · [24 工具很多怎么选对](#q24) · [19 幻觉怎么减少](#q19)
-- **五、上线以后的工程与安全**：[11 工具调用失败、超时、参数出错怎么处理](#q11) · [28 死循环怎么防](#q28) · [16 流式输出、延迟、并发](#q16) · [20 Agent 安全](#q20)
+- **五、上线以后的工程与安全**：[11 工具调用失败、超时、参数出错怎么处理](#q11) · [28 死循环怎么防](#q28) · [32 长程任务与断点续跑](#q32) · [16 流式输出、延迟、并发](#q16) · [20 Agent 安全](#q20)
 - **六、RAG 与知识库**：[01 文字版](../questions/01-rag-pipeline.md) · [15 文字版](../questions/15-rag-troubleshooting.md)
 - **七、评测与 bad case 迭代**：[04 Agent 效果怎么评测](#q04) · [13 bad case 怎么定位、怎么回流](#q13)
-- **八、综合实战与系统设计**：[02 文字版](../questions/02-ai-coding.md) · [29 从零设计一个 Agent](#q29)
+- **八、综合实战与系统设计**：[02 文字版](../questions/02-ai-coding.md) · [30 主流 Harness 底层差异](#q30) · [31 SDD 规格驱动开发](#q31) · [29 从零设计一个 Agent](#q29)
 
 ---
 
@@ -216,5 +216,37 @@
 📖 完整详解：[`questions/29-design-an-agent.md`](../questions/29-design-an-agent.md)
 
 ![29 从零设计一个 Agent：场景题按什么顺序答 面试答法](./29-design-an-agent-cheatsheet.jpg)
+
+---
+
+## <a id="q30"></a>30｜主流 Harness 底层差异：同样的循环，各家到底改了哪几层
+
+📖 完整详解：[`questions/30-harness-internals.md`](../questions/30-harness-internals.md)
+
+![30 主流 Harness 底层差异：同样的循环，各家到底改了哪几层 面试答法](./30-harness-internals-cheatsheet.jpg)
+
+---
+
+## <a id="q31"></a>31｜SDD 规格驱动开发：先立可验收契约，再让 AI 写代码
+
+📖 完整详解：[`questions/31-spec-driven-development.md`](../questions/31-spec-driven-development.md)
+
+![31 SDD 规格驱动开发：先立可验收契约，再让 AI 写代码 面试答法](./31-spec-driven-development-cheatsheet.jpg)
+
+---
+
+## <a id="q32"></a>32｜长程任务与断点续跑：挂了或等人审批，怎么安全续上
+
+📖 完整详解：[`questions/32-long-running-tasks-and-resume.md`](../questions/32-long-running-tasks-and-resume.md)
+
+![32 长程任务与断点续跑：挂了或等人审批，怎么安全续上 面试答法](./32-long-running-tasks-and-resume-cheatsheet.jpg)
+
+---
+
+## <a id="q33"></a>33｜Java 和 Go 做 Agent：Spring AI、Eino 与 Agent SDK 怎么选
+
+📖 完整详解：[`questions/33-java-go-agent-frameworks.md`](../questions/33-java-go-agent-frameworks.md)
+
+![33 Java 和 Go 做 Agent：Spring AI、Eino 与 Agent SDK 怎么选 面试答法](./33-java-go-agent-frameworks-cheatsheet.jpg)
 
 ---

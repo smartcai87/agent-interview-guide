@@ -23,7 +23,7 @@ function rewrittenHref(href: string, page: string): string | undefined {
 export default defineConfig({
   lang: 'zh-CN',
   title: 'Agent 高频面试题指南',
-  description: '基于 332 场一手面经统计与 500+ 篇复核：29 道 Agent / AI 应用开发高频面试题单与 28 篇工程级详解',
+  description: '基于 332 场一手面经统计与 500+ 篇复核：29 道 Agent / AI 应用开发高频面试题单，加 4 道新增题，共 32 篇工程级详解',
   base,
   cleanUrls: true,
   lastUpdated: true,
@@ -107,10 +107,10 @@ export default defineConfig({
       {
         text: '全局导览',
         items: [
-          { text: '🏠 首页：路线图与 29 题总表', link: '/' },
+          { text: '🏠 首页：路线图与题目总表', link: '/' },
           { text: '📋 00｜完整面试题单与趋势', link: '/00-question-bank' },
           { text: '🩺 简历与项目自查清单', link: '/self-check' },
-          { text: '📱 25 张一图速记卡合集', link: '/cheatsheets/' },
+          { text: '📱 29 张一图速记卡合集', link: '/cheatsheets/' },
           { text: '📊 面经样本命中表数据集', link: '/data/' }
         ]
       },
@@ -144,7 +144,8 @@ export default defineConfig({
           { text: '14｜ReAct 和 Plan-and-Execute', link: '/questions/14-react-and-plan-execute' },
           { text: '03｜为什么要多 Agent', link: '/questions/03-multi-agent' },
           { text: '17｜意图识别和路由', link: '/questions/17-intent-and-routing' },
-          { text: '10｜LangGraph 与 LangChain', link: '/questions/10-langgraph-and-langchain' }
+          { text: '10｜LangGraph 与 LangChain', link: '/questions/10-langgraph-and-langchain' },
+          { text: '33｜Java 和 Go 做 Agent：框架怎么选', link: '/questions/33-java-go-agent-frameworks' }
         ]
       },
       {
@@ -162,6 +163,7 @@ export default defineConfig({
         items: [
           { text: '11｜工具调用失败、超时、参数出错', link: '/questions/11-tool-call-failures' },
           { text: '28｜死循环怎么防', link: '/questions/28-loop-prevention' },
+          { text: '32｜长程任务与断点续跑', link: '/questions/32-long-running-tasks-and-resume' },
           { text: '16｜流式输出、延迟、并发', link: '/questions/16-streaming-latency-concurrency' },
           { text: '20｜Agent 安全：注入、越权与沙箱', link: '/questions/20-agent-security' }
         ]
@@ -188,6 +190,8 @@ export default defineConfig({
         items: [
           { text: '02｜平时用哪些 AI Coding 工具', link: '/questions/02-ai-coding' },
           { text: '25｜怎么保证 AI 生成代码的质量', link: '/questions/25-ai-code-quality' },
+          { text: '30｜主流 Harness 底层差异', link: '/questions/30-harness-internals' },
+          { text: '31｜SDD 规格驱动开发', link: '/questions/31-spec-driven-development' },
           { text: '29｜从零设计一个 Agent（总复习索引）', link: '/questions/29-design-an-agent' }
         ]
       }

@@ -6,7 +6,8 @@
 2. 将 Obsidian ![[40_Assets/...]] 与相对路径图片统一转换为标准 Markdown 相对链接。
 3. 移除单篇顶部重复的 5:2 大封面图（仅保留合集总封面用于首页）；将文末「面试答法」竖版长图折叠并同步归档至 cheatsheets/。
 4. 将全部 227+ 处指向本系列 X 推文/长文的链接转换为仓库内 .md 相对路径，并将正文中提及的「第 N 题」自动转为内链。
-5. 拷贝并轻量化配图（对大图采用 4:4:4 无色度降采样 JPEG 优化，确保深色背景橙色细字边缘锐利），同步 26 张脱敏样本命中表 CSV。
+5. 拷贝并轻量化配图（对大图采用 4:4:4 无色度降采样 JPEG 优化，确保深色背景橙色细字边缘锐利），同步各题的脱敏样本命中表 CSV。
+6. 第 30 题起是题单之后的新增题（另一段样本），不进题单排名：页头标「新增题」，并在题单页末尾追加一节说明。
 """
 
 from __future__ import annotations
@@ -32,17 +33,18 @@ class QuestionMeta:
     sessions: int
     top_companies: str
     rescan_note: str = ""
+    supplement: bool = False  # 题单（8.18–10.18）之后的新增题，不进题单排名
 
 
 MODULES = [
     ("fundamentals", "一、先搞清 Agent 是什么", [21, 9, 27, 7, 8, 18]),
     ("context-cost", "二、上下文、记忆与成本", [5, 6, 12, 26]),
-    ("architecture", "三、架构与编排怎么选", [23, 14, 3, 17, 10]),
+    ("architecture", "三、架构与编排怎么选", [23, 14, 3, 17, 10, 33]),
     ("reliability", "四、让输出靠得住", [22, 24, 19]),
-    ("production", "五、上线以后的工程与安全", [11, 28, 16, 20]),
+    ("production", "五、上线以后的工程与安全", [11, 28, 32, 16, 20]),
     ("rag", "六、RAG 与知识库", [1, 15]),
     ("eval", "七、评测与 bad case 迭代", [4, 13]),
-    ("synthesis", "八、综合实战与系统设计", [2, 25, 29]),
+    ("synthesis", "八、综合实战与系统设计", [2, 25, 30, 31, 29]),
 ]
 
 QUESTIONS: dict[int, QuestionMeta] = {
@@ -75,7 +77,17 @@ QUESTIONS: dict[int, QuestionMeta] = {
     27: QuestionMeta(27, "27-function-calling", "Function Calling 的原理：模型怎么决定调哪个工具", "fundamentals", 14, 14, "字节、阿里、腾讯、百度", "复核重读 24 人 / 26 场"),
     28: QuestionMeta(28, "28-loop-prevention", "死循环怎么防：没到步数上限，怎么发现它在转圈", "production", 11, 12, "字节、阿里", "复核重读 23 人 / 28 场"),
     29: QuestionMeta(29, "29-design-an-agent", "从零设计一个 Agent：场景题按什么顺序答", "synthesis", 11, 11, "网易、百度", "复核重读 29 人 / 33 场"),
+    # 新增题：作者数 / 场次取自 2026-10-19 至 12-20 的样本，和题单的 332 场不是同一批
+    30: QuestionMeta(30, "30-harness-internals", "主流 Harness 底层差异：同样的循环，各家到底改了哪几层", "synthesis", 28, 41, "字节等", supplement=True),
+    31: QuestionMeta(31, "31-spec-driven-development", "SDD 规格驱动开发：先立可验收契约，再让 AI 写代码", "synthesis", 13, 15, "分布较散", supplement=True),
+    32: QuestionMeta(32, "32-long-running-tasks-and-resume", "长程任务与断点续跑：挂了或等人审批，怎么安全续上", "production", 19, 23, "小红书、科大讯飞", supplement=True),
+    33: QuestionMeta(33, "33-java-go-agent-frameworks", "Java 和 Go 做 Agent：Spring AI、Eino 与 Agent SDK 怎么选", "architecture", 16, 18, "字节、小红书、阿里", supplement=True),
 }
+
+SUPPLEMENT_SAMPLE = "2026-10-19 至 12-20 样本"
+SUPPLEMENT_SAMPLE_DETAIL = "444 场、225 位作者，其中核心 Agent 与 AI 岗 284 场、149 位作者"
+# 有独立详解的题目（第 25 题并入第 02 篇，没有单独的源文件）
+ARTICLE_NUMS = [n for n in sorted(QUESTIONS) if n != 25]
 
 MODULE_NAME_MAP = {m_id: m_title for m_id, m_title, _ in MODULES}
 MODULE_NEIGHBORS: dict[int, tuple[int | None, int | None]] = {}
@@ -215,7 +227,7 @@ def build_question_25_page() -> str:
 
 **系列导航**
 - 按题号：⬅️ 上一题：[24｜工具很多怎么选对](./24-tool-selection-at-scale.md) ｜ 🏠 [返回总目录](../README.md) ｜ ➡️ 下一题：[26｜System Prompt 怎么设计、怎么调](./26-system-prompt-design.md)
-- 同模块（八、综合实战与系统设计）：⬅️ 上一篇：[02｜平时用哪些 AI Coding 工具，怎么用](./02-ai-coding.md) ｜ ➡️ 下一篇：[29｜从零设计一个 Agent](./29-design-an-agent.md)
+- 同模块（八、综合实战与系统设计）：⬅️ 上一篇：[02｜平时用哪些 AI Coding 工具，怎么用](./02-ai-coding.md) ｜ ➡️ 下一篇：[30｜主流 Harness 底层差异](./30-harness-internals.md)
 """
 
 
@@ -237,10 +249,11 @@ def main() -> None:
     for d in (q_out_dir, img_out_dir, cheat_out_dir, csv_out_dir):
         d.mkdir(parents=True, exist_ok=True)
 
-    # 1. 扫描全部 30 篇源文件并建立 X status/article ID -> 目标文件映射
+    # 1. 扫描全部源文件（题单、合集、各题详解）并建立 X status/article ID -> 目标文件映射
     md_files = sorted(glob.glob(str(vault / "30_Published" / "*" / "2026*Agent高频*.md")))
-    if len(md_files) != 30:
-        raise RuntimeError(f"Expected 30 markdown files, found {len(md_files)}")
+    expected_md = len(ARTICLE_NUMS) + 2  # 各题详解 + 题单 + 合集
+    if len(md_files) != expected_md:
+        raise RuntimeError(f"Expected {expected_md} markdown files, found {len(md_files)}")
 
     bank_src: Path | None = None
     collection_src: Path | None = None
@@ -278,14 +291,14 @@ def main() -> None:
             question_x_info[q_num] = (source_url, pub_date)
 
     assert bank_src and collection_src, "Missing question bank or collection markdown"
-    assert len(question_srcs) == 28, f"Expected 28 question files, got {len(question_srcs)}"
+    assert sorted(question_srcs) == ARTICLE_NUMS, f"Question files mismatch: got {sorted(question_srcs)}"
 
     # 拷贝合集总封面
     collection_cover_src = assets_src / "20261027-Agent高频面试题合集-cover.jpg"
     if collection_cover_src.exists():
         optimize_and_copy_image(collection_cover_src, out_dir / "assets" / "cover-collection.jpg", max_kb=600)
 
-    # 2. 拷贝并重命名 26 张样本命中表 CSV
+    # 2. 拷贝并重命名各题的样本命中表 CSV
     csv_map: dict[int, tuple[str, int]] = {}  # q_num -> (csv_filename, row_count)
     for csv_path_str in sorted(glob.glob(str(assets_src / "*Agent高频题*命中表.csv"))):
         cp = Path(csv_path_str)
@@ -319,7 +332,7 @@ def main() -> None:
 
         return re.sub(r"https://x\.com/cxjwin/(?:status|article)/(\d+)", repl_url, body_text)
 
-    # 3. 转换 28 篇逐题详解
+    # 3. 转换逐题详解
     cheatsheet_records: list[tuple[int, str, str]] = []  # (q_num, short_title, filename)
     img_count = 0
 
@@ -390,10 +403,13 @@ def main() -> None:
 
         # 在 H1 标题下方注入顶部面包屑与元数据栏
         mod_title = MODULE_NAME_MAP[q_meta.module_id]
-        freq_str = f"题单考频：**#{q_num:02d}**（{q_meta.authors} 位作者 / {q_meta.sessions} 场"
-        if q_meta.rescan_note:
-            freq_str += f"；{q_meta.rescan_note}"
-        freq_str += "）"
+        if q_meta.supplement:
+            freq_str = f"新增题（{SUPPLEMENT_SAMPLE}）：**{q_meta.authors} 位作者 / {q_meta.sessions} 场**"
+        else:
+            freq_str = f"题单考频：**#{q_num:02d}**（{q_meta.authors} 位作者 / {q_meta.sessions} 场"
+            if q_meta.rescan_note:
+                freq_str += f"；{q_meta.rescan_note}"
+            freq_str += "）"
         top_bar = f"> [🏠 返回总目录](../README.md) ｜ [📋 完整题单](../00-question-bank.md) ｜ 模块：**{mod_title}** ｜ {freq_str}"
 
         lines_after_h1 = cleaned_body.splitlines()
@@ -487,6 +503,24 @@ def main() -> None:
         bank_top = "> [🏠 返回总目录](./README.md) ｜ [🩺 简历自查清单](./self-check.md) ｜ [📱 速记卡合集](./cheatsheets/README.md) ｜ [📊 开源样本表](./data/README.md)"
         bank_body = f"{b_lines[0]}\n\n{bank_top}\n\n" + "\n".join(b_lines[1:]).lstrip("\n")
 
+    supp = [QUESTIONS[n] for n in ARTICLE_NUMS if QUESTIONS[n].supplement]
+    if supp:
+        supp_lines = [
+            "",
+            "",
+            f"## 题单之后的新增题（{SUPPLEMENT_SAMPLE}）",
+            "",
+            f"上面的题单统计到 2026-10-18 为止。之后两个月（2026-10-19 至 12-20）的牛客一手面经又过了一遍，共 {SUPPLEMENT_SAMPLE_DETAIL}。"
+            f"从这批面经里另外整理出 {len(supp)} 道题，各写了一篇详解。两段样本的时间和底数不同，下面的作者数、场次不和上面的排名混排。",
+            "",
+            "| # | 题目 | 作者 | 场次 | 样本表 |",
+            "|---:|---|---:|---:|---|",
+        ]
+        for qm in supp:
+            csv_cell = f"[`{csv_map[qm.num][0]}`](./data/hits/{csv_map[qm.num][0]})" if qm.num in csv_map else "—"
+            supp_lines.append(f"| {qm.num:02d} | [{qm.short_title}](./questions/{qm.slug}.md) | {qm.authors} | {qm.sessions} | {csv_cell} |")
+        bank_body += "\n".join(supp_lines)
+
     bx_url, bx_date = bank_x_info
     bank_footer = (
         "\n\n---\n\n"
@@ -496,13 +530,13 @@ def main() -> None:
     )
     (out_dir / "00-question-bank.md").write_text(bank_body + bank_footer, encoding="utf-8")
 
-    # 5. 生成 cheatsheets/README.md（25 张一图速记卡合集）
+    # 5. 生成 cheatsheets/README.md（一图速记卡合集）
     cheat_md_lines = [
         "# 📱 Agent 高频面试题：一图速记卡合集",
         "",
         "> [🏠 返回总目录](../README.md) ｜ [📋 完整题单](../00-question-bank.md) ｜ [🩺 简历自查清单](../self-check.md)",
         "",
-        "这里汇总了系列中 **25 道高频题**文末配套的「面试答法」竖版速记长图（每张包含：**两分钟回答主线 + 项目准备要点 + 高频失分点**），方便拷贝到手机相册在面试前快速过一遍。",
+        f"这里汇总了系列中 **{len(cheatsheet_records)} 道题**文末配套的「面试答法」竖版速记长图（每张包含：**两分钟回答主线 + 项目准备要点 + 高频失分点**），方便拷贝到手机相册在面试前快速过一遍。",
         "",
         "> 注：第 01 题（RAG 链路）、第 02 题（AI Coding，含第 25 题）与第 15 题（RAG 排查）发布较早，未单独绘制竖版长图，可直接阅读对应文章末节的「面试怎么答」文字版。",
         "",
@@ -534,14 +568,14 @@ def main() -> None:
         ])
     (cheat_out_dir / "README.md").write_text("\n".join(cheat_md_lines).rstrip() + "\n", encoding="utf-8")
 
-    # 6. 生成 data/README.md（26 张脱敏样本命中表说明与目录）
+    # 6. 生成 data/README.md（脱敏样本命中表说明与目录）
     total_rows = sum(r for _, r in csv_map.values())
     data_md_lines = [
         "# 📊 面经样本命中表数据集（脱敏版）",
         "",
         "> [🏠 返回总目录](../README.md) ｜ [📋 完整题单与统计方法](../00-question-bank.md)",
         "",
-        "本目录收录了撰写各篇详解时人工逐篇复核整理的 **26 张面经样本命中表**（共 **" + f"{total_rows:,}" + " 条**命中记录），用于支撑每篇开头的「追问方向考频表」与文末「出处」。",
+        f"本目录收录了撰写各篇详解时人工逐篇复核整理的 **{len(csv_map)} 张面经样本命中表**（共 **{total_rows:,} 条**命中记录），用于支撑每篇开头的「追问方向考频表」与文末「出处」。",
         "",
         "## 字段与隐私合规说明",
         "",
@@ -549,7 +583,7 @@ def main() -> None:
         "",
         "| 字段 | 说明 |",
         "|---|---|",
-        "| `发帖日期` | 牛客原帖发布日期（2026-08-18 至 2026-10-18 秋招季） |",
+        "| `发帖日期` | 牛客原帖发布日期（第 01～29 题：2026-08-18 至 2026-10-18 秋招季；第 30～33 题：2026-10-19 至 2026-12-20） |",
         "| `标题` | 原帖标题（用于识别公司、岗位方向与面试轮次） |",
         "| `链接` | 牛客网原帖 URL（可点击回溯核对上下文） |",
         "| `作者（哈希）` | 发帖人标识经单向哈希截断后的匿名串，仅用于「同一作者发多帖只计一次独立作者数」去重 |",
@@ -557,6 +591,7 @@ def main() -> None:
         "",
         "- **不搬运原文**：数据集仅记录元数据、分类标签与原帖链接，不存储面经正文内容。",
         "- **两套统计底数说明**：「题单」数字是在筛选后的 332 场 Agent/AI 应用相关面经中按关键词归类并按独立作者去重；撰写各篇详解时，在保留链接的样本池（231 场～516 篇，其中第 02、09、10 题做过不限岗位的全量重扫）中进行了人工重读，补入了不带显式关键词的问法并剔除了后端同名八股噪声，因此两套数字分列展示、不直接相加。",
+        f"- **新增题用的是另一段样本**：第 30～33 题取自 2026-10-19 至 12-20 的牛客一手面经（{SUPPLEMENT_SAMPLE_DETAIL}），发帖时间在题单样本之后，数字不和前 29 题的两套底数混排。",
         "- 第 01 题（RAG 链路）与第 15 题（RAG 排查）成稿最早，出处已列于对应文章末尾，未单独导出命中表 CSV。",
         "",
         "## 文件清单",
@@ -567,7 +602,7 @@ def main() -> None:
     for qn in sorted(csv_map.keys()):
         fname, r_cnt = csv_map[qn]
         q_meta = QUESTIONS[qn]
-        note = "（不限岗重扫）" if qn == 2 else ""
+        note = "（不限岗重扫）" if qn == 2 else ("（新增题）" if q_meta.supplement else "")
         data_md_lines.append(
             f"| {qn:02d} | {q_meta.short_title}{note} | [`hits/{fname}`](./hits/{fname}) | {r_cnt} | [查看详解](../questions/{q_meta.slug}.md) |"
         )
@@ -578,7 +613,7 @@ def main() -> None:
     total_img_bytes = sum(p.stat().st_size for p in (out_dir / "assets").rglob("*.jpg")) + sum(
         p.stat().st_size for p in cheat_out_dir.rglob("*.jpg")
     )
-    print(f"✅ Synced 28 question articles + 00-question-bank + Q25 redirect page.")
+    print(f"✅ Synced {len(question_srcs)} question articles + 00-question-bank + Q25 redirect page.")
     print(f"✅ Exported {img_count} article/cheatsheet images + 1 cover ({total_img_bytes / (1024*1024):.1f} MB total).")
     print(f"✅ Exported {len(csv_map)} CSV hit tables ({total_rows} total rows).")
 

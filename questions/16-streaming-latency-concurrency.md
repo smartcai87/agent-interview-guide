@@ -598,5 +598,5 @@ vLLM 在这个基础上用 PagedAttention 管 KV Cache：像操作系统分页�
 
 **系列导航**
 - **按题号顺序**：⬅️ 上一题：[15｜RAG 效果差、召回不准，从哪排查](./15-rag-troubleshooting.md) ｜ 🏠 [返回总目录](../README.md) ｜ ➡️ 下一题：[17｜意图识别和路由：怎么分、交给谁、分错了怎么办](./17-intent-and-routing.md)
-- **同模块（五、上线以后的工程与安全）**：⬅️ 同模块上一篇：[28｜死循环怎么防：没到步数上限，怎么发现它在转圈](./28-loop-prevention.md) ｜ ➡️ 同模块下一篇：[20｜Agent 安全：注入、越权和沙箱，防线放在哪一层](./20-agent-security.md)
+- **同模块（五、上线以后的工程与安全）**：⬅️ 同模块上一篇：[32｜长程任务与断点续跑：挂了或等人审批，怎么安全续上](./32-long-running-tasks-and-resume.md) ｜ ➡️ 同模块下一篇：[20｜Agent 安全：注入、越权和沙箱，防线放在哪一层](./20-agent-security.md)
 - **原文与讨论**：首发于 X（[@cxjwin](https://x.com/cxjwin)，2026-11-07）· [查看原帖与评论区](https://x.com/cxjwin/status/2119001816411382213)

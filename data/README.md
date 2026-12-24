@@ -2,7 +2,7 @@
 
 > [🏠 返回总目录](../README.md) ｜ [📋 完整题单与统计方法](../00-question-bank.md)
 
-本目录收录了撰写各篇详解时人工逐篇复核整理的 **26 张面经样本命中表**（共 **1,654 条**命中记录），用于支撑每篇开头的「追问方向考频表」与文末「出处」。
+本目录收录了撰写各篇详解时人工逐篇复核整理的 **30 张面经样本命中表**（共 **1,751 条**命中记录），用于支撑每篇开头的「追问方向考频表」与文末「出处」。
 
 ## 字段与隐私合规说明
 
@@ -10,7 +10,7 @@
 
 | 字段 | 说明 |
 |---|---|
-| `发帖日期` | 牛客原帖发布日期（2026-08-18 至 2026-10-18 秋招季） |
+| `发帖日期` | 牛客原帖发布日期（第 01～29 题：2026-08-18 至 2026-10-18 秋招季；第 30～33 题：2026-10-19 至 2026-12-20） |
 | `标题` | 原帖标题（用于识别公司、岗位方向与面试轮次） |
 | `链接` | 牛客网原帖 URL（可点击回溯核对上下文） |
 | `作者（哈希）` | 发帖人标识经单向哈希截断后的匿名串，仅用于「同一作者发多帖只计一次独立作者数」去重 |
@@ -18,6 +18,7 @@
 
 - **不搬运原文**：数据集仅记录元数据、分类标签与原帖链接，不存储面经正文内容。
 - **两套统计底数说明**：「题单」数字是在筛选后的 332 场 Agent/AI 应用相关面经中按关键词归类并按独立作者去重；撰写各篇详解时，在保留链接的样本池（231 场～516 篇，其中第 02、09、10 题做过不限岗位的全量重扫）中进行了人工重读，补入了不带显式关键词的问法并剔除了后端同名八股噪声，因此两套数字分列展示、不直接相加。
+- **新增题用的是另一段样本**：第 30～33 题取自 2026-10-19 至 12-20 的牛客一手面经（444 场、225 位作者，其中核心 Agent 与 AI 岗 284 场、149 位作者），发帖时间在题单样本之后，数字不和前 29 题的两套底数混排。
 - 第 01 题（RAG 链路）与第 15 题（RAG 排查）成稿最早，出处已列于对应文章末尾，未单独导出命中表 CSV。
 
 ## 文件清单
@@ -50,3 +51,7 @@
 | 27 | Function Calling 的原理：模型怎么决定调哪个工具 | [`hits/27-function-calling.csv`](./hits/27-function-calling.csv) | 26 | [查看详解](../questions/27-function-calling.md) |
 | 28 | 死循环怎么防：没到步数上限，怎么发现它在转圈 | [`hits/28-loop-prevention.csv`](./hits/28-loop-prevention.csv) | 28 | [查看详解](../questions/28-loop-prevention.md) |
 | 29 | 从零设计一个 Agent：场景题按什么顺序答 | [`hits/29-design-an-agent.csv`](./hits/29-design-an-agent.csv) | 33 | [查看详解](../questions/29-design-an-agent.md) |
+| 30 | 主流 Harness 底层差异：同样的循环，各家到底改了哪几层（新增题） | [`hits/30-harness-internals.csv`](./hits/30-harness-internals.csv) | 41 | [查看详解](../questions/30-harness-internals.md) |
+| 31 | SDD 规格驱动开发：先立可验收契约，再让 AI 写代码（新增题） | [`hits/31-spec-driven-development.csv`](./hits/31-spec-driven-development.csv) | 15 | [查看详解](../questions/31-spec-driven-development.md) |
+| 32 | 长程任务与断点续跑：挂了或等人审批，怎么安全续上（新增题） | [`hits/32-long-running-tasks-and-resume.csv`](./hits/32-long-running-tasks-and-resume.csv) | 23 | [查看详解](../questions/32-long-running-tasks-and-resume.md) |
+| 33 | Java 和 Go 做 Agent：Spring AI、Eino 与 Agent SDK 怎么选（新增题） | [`hits/33-java-go-agent-frameworks.csv`](./hits/33-java-go-agent-frameworks.csv) | 18 | [查看详解](../questions/33-java-go-agent-frameworks.md) |

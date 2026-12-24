@@ -287,5 +287,5 @@ Anthropic 那篇《Building effective agents》说得很直接：框架让起步
 
 **系列导航**
 - **按题号顺序**：⬅️ 上一题：[09｜Harness、Agent Loop、Runtime 是什么，怎么搭](./09-harness-and-agent-loop.md) ｜ 🏠 [返回总目录](../README.md) ｜ ➡️ 下一题：[11｜工具调用失败、超时、参数出错怎么处理](./11-tool-call-failures.md)
-- **同模块（三、架构与编排怎么选）**：⬅️ 同模块上一篇：[17｜意图识别和路由：怎么分、交给谁、分错了怎么办](./17-intent-and-routing.md)
+- **同模块（三、架构与编排怎么选）**：⬅️ 同模块上一篇：[17｜意图识别和路由：怎么分、交给谁、分错了怎么办](./17-intent-and-routing.md) ｜ ➡️ 同模块下一篇：[33｜Java 和 Go 做 Agent：Spring AI、Eino 与 Agent SDK 怎么选](./33-java-go-agent-frameworks.md)
 - **原文与讨论**：首发于 X（[@cxjwin](https://x.com/cxjwin)，2026-11-02）· [查看原帖与评论区](https://x.com/cxjwin/status/2117040468005671384)

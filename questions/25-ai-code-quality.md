@@ -29,4 +29,4 @@
 
 **系列导航**
 - 按题号：⬅️ 上一题：[24｜工具很多怎么选对](./24-tool-selection-at-scale.md) ｜ 🏠 [返回总目录](../README.md) ｜ ➡️ 下一题：[26｜System Prompt 怎么设计、怎么调](./26-system-prompt-design.md)
-- 同模块（八、综合实战与系统设计）：⬅️ 上一篇：[02｜平时用哪些 AI Coding 工具，怎么用](./02-ai-coding.md) ｜ ➡️ 下一篇：[29｜从零设计一个 Agent](./29-design-an-agent.md)
+- 同模块（八、综合实战与系统设计）：⬅️ 上一篇：[02｜平时用哪些 AI Coding 工具，怎么用](./02-ai-coding.md) ｜ ➡️ 下一篇：[30｜主流 Harness 底层差异](./30-harness-internals.md)

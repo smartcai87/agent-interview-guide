@@ -346,6 +346,17 @@
 - 图片形式的面经没读。小红书没纳入；linux.do 9 月只找到两个讨论帖（[agent开发面试内容](https://linux.do/t/topic/2911456)、[最近面试了一个佬友](https://linux.do/t/topic/2966377)），没有成体系的面经，未计入。
 - 10 月 20 日写第 15 题详解时，又发现样本里混着 5 篇不是面经的帖子：学习建议、JD 解读、评论帖、多场面试的总结帖各一篇，还有一篇写的是去年的面试。总数和各题计数暂未重算；这 5 篇出自 4 位作者，单题最多多算 4 位作者。
 
+## 题单之后的新增题（2026-10-19 至 12-20 样本）
+
+上面的题单统计到 2026-10-18 为止。之后两个月（2026-10-19 至 12-20）的牛客一手面经又过了一遍，共 444 场、225 位作者，其中核心 Agent 与 AI 岗 284 场、149 位作者。从这批面经里另外整理出 4 道题，各写了一篇详解。两段样本的时间和底数不同，下面的作者数、场次不和上面的排名混排。
+
+| # | 题目 | 作者 | 场次 | 样本表 |
+|---:|---|---:|---:|---|
+| 30 | [主流 Harness 底层差异：同样的循环，各家到底改了哪几层](./questions/30-harness-internals.md) | 28 | 41 | [`30-harness-internals.csv`](./data/hits/30-harness-internals.csv) |
+| 31 | [SDD 规格驱动开发：先立可验收契约，再让 AI 写代码](./questions/31-spec-driven-development.md) | 13 | 15 | [`31-spec-driven-development.csv`](./data/hits/31-spec-driven-development.csv) |
+| 32 | [长程任务与断点续跑：挂了或等人审批，怎么安全续上](./questions/32-long-running-tasks-and-resume.md) | 19 | 23 | [`32-long-running-tasks-and-resume.csv`](./data/hits/32-long-running-tasks-and-resume.csv) |
+| 33 | [Java 和 Go 做 Agent：Spring AI、Eino 与 Agent SDK 怎么选](./questions/33-java-go-agent-frameworks.md) | 16 | 18 | [`33-java-go-agent-frameworks.csv`](./data/hits/33-java-go-agent-frameworks.csv) |
+
 ---
 
 **系列导航**
